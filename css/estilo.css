@@ -6,7 +6,7 @@ button,select,input{font:inherit;color:inherit;background:#0f131c;border:1px sol
 button{cursor:pointer}:focus-visible{outline:3px solid var(--acc);outline-offset:1px}
 #mapa{position:fixed;inset:0}
 header{position:fixed;z-index:3;top:0;left:0;right:0;display:flex;gap:16px;align-items:center;padding:10px 16px;background:var(--caja)}
-header h1{font-size:20px;line-height:1.1;font-weight:800}header a{margin-left:auto;font-size:14px;white-space:nowrap}
+header h1{font-size:20px;line-height:1.1;font-weight:800}header nav{margin-left:auto;display:flex;gap:16px}header a{font-size:14px;white-space:nowrap}
 #buscar{position:relative;flex:0 1 380px}#q{width:100%}
 #sug{position:absolute;top:48px;left:0;right:0;margin:0;padding:4px;list-style:none;background:#151b27;border:1px solid var(--line);border-radius:6px;max-height:50vh;overflow:auto}
 #sug button{width:100%;border:0;background:none;text-align:left;padding:8px 10px}#sug button:hover,#sug button:focus{background:#253049}#sug li.mut{padding:8px 10px}

@@ -32,6 +32,7 @@ python3 -m http.server 8000
 | Ruta | Contenido |
 |---|---|
 | `index.html`, `metodo.html` | El mapa y la página de método |
+| `dashboard.html`, `js/dashboard.js`, `css/dashboard.css` | Dashboard con filtros, gráficos, tablas y descarga en CSV |
 | `js/app.js` | Mapa, filtros, ficha y buscador. Los ajustes están al principio |
 | `js/delitos.js` | Catálogo de delitos, colores y totales nacionales |
 | `datos/` | Datos y límites municipales que lee la web |
@@ -46,6 +47,8 @@ python3 -m http.server 8000
 ```bash
 cd scripts
 npm pack es-atlas && mkdir -p es-atlas && tar xzf es-atlas-*.tgz -C es-atlas
+python3 descargar_limites.py   # límites del IGN, unos 140 MB
+npx mapshaper ign/municipios.geojson -simplify dp interval=30 keep-shapes -rename-layers municipalities -o ign/limites.json format=topojson quantization=400000 id-field=id
 python3 comprobar.py   # cada municipio debe sumar el total oficial
 python3 preparar.py
 ```
@@ -73,7 +76,7 @@ No hay datos públicos por calle. Los municipios con rayas no tienen cifra propi
 
 - Delitos: Ministerio del Interior, balance del tercer trimestre de 2026 (provisional).
 - Población: INE, 1 de enero de 2025.
-- Límites: Instituto Geográfico Nacional (CC BY 4.0), vía [es-atlas](https://github.com/martgnz/es-atlas) (MIT).
+- Límites: Instituto Geográfico Nacional (CC BY 4.0), simplificados a 30 m con [mapshaper](https://github.com/mbloch/mapshaper). Nombres: [es-atlas](https://github.com/martgnz/es-atlas) (MIT).
 - Calles: © colaboradores de OpenStreetMap (ODbL).
 - MapLibre GL JS: BSD de 3 cláusulas, en `vendor/LICENSE-maplibre.txt`.
 

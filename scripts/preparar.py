@@ -1,6 +1,7 @@
 """Genera datos/datos.json, datos/provincias.json y datos/municipios.json.
 Uso, desde la carpeta scripts:
     npm pack es-atlas && mkdir -p es-atlas && tar xzf es-atlas-*.tgz -C es-atlas
+    python3 descargar_limites.py   # y la orden de mapshaper que indica
     python3 comprobar.py && python3 preparar.py
 """
 import json,collections,unicodedata,re
@@ -28,7 +29,9 @@ def centro(rs):
     for p,s in zip(q,q[1:]+q[:1]):
         c=p[0]*s[1]-s[0]*p[1];cx+=(p[0]+s[0])*c;cy+=(p[1]+s[1])*c
     return round(cx/6/a,4),round(cy/6/a,4)
-t=json.load(open(A+'municipalities.json'));ar=arcs(t)
+t=json.load(open('ign/limites.json'));ar=arcs(t)                # límites: IGN
+NM={x['id']:x['properties']['name'] for x in json.load(open(A+'municipalities.json'))['objects']['municipalities']['geometries'] if x.get('properties')}
+for x in t['objects']['municipalities']['geometries']: x['properties']['name']=NM.get(x['id'],x['properties']['name'])   # nombres: es-atlas, y el del IGN si falta
 G={x['id']:x for x in t['objects']['municipalities']['geometries'] if x.get('properties')}
 pt=json.load(open(A+'provinces.json'))
 PR={g['id']:g for g in pt['objects']['provinces']['geometries']}

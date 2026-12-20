@@ -82,6 +82,7 @@ function descomprime(t) {                                      // TopoJSON a Geo
   return {type: 'FeatureCollection', features: t.g.map(([id, n, p, g]) => { const r = porId.has(id) ? 0 : 1; return {type: 'Feature', properties: {id, n, r, k: r ? 'R' + p : id}, geometry: {type: 'MultiPolygon', coordinates: g.map(q => q.map(anillo))}}; }),
     lineas: {type: 'FeatureCollection', features: lin.map((l, n) => ({type: 'Feature', properties: {n}, geometry: {type: 'MultiLineString', coordinates: l}}))}};
 }
+const contorno = id => ({type: 'FeatureCollection', features: geo.features.filter(f => f.properties.id === id)});   // un solo municipio: resaltar no obliga a rehacer todos
 async function monta() {
   mapa = new maplibregl.Map({container: 'mapa', style: await estilo(), bounds: PENINSULA, fitBoundsOptions: {padding: margen()}, minZoom: 3, maxZoom: 17, dragRotate: false, pitchWithRotate: false, attributionControl: false});
   mapa.touchZoomRotate.disableRotation();
@@ -92,14 +93,14 @@ async function monta() {
     const capas = mapa.getStyle().layers, antes = capas[capas.findLastIndex(l => l.type !== 'symbol') + 1]?.id;       // encima de las calles y debajo de los nombres
     const z = (...p) => ['interpolate', ['linear'], ['zoom'], ...p], nivel = (...n) => ['in', ['get', 'n'], ['literal', n]];
     mapa.addImage('rayas', rayas(), {pixelRatio: 2});
-    mapa.addSource('mun', {type: 'geojson', data: geo, promoteId: 'id', tolerance: .1}); mapa.addSource('lin', {type: 'geojson', data: geo.lineas, tolerance: .1}); mapa.addSource('pun', {type: 'geojson', data: puntos()});
+    mapa.addSource('mun', {type: 'geojson', data: geo, tolerance: .1}); mapa.addSource('lin', {type: 'geojson', data: geo.lineas}); for (const s of ['sobre', 'elegido']) mapa.addSource(s, {type: 'geojson', data: contorno('')}); mapa.addSource('pun', {type: 'geojson', data: puntos()});
     mapa.addLayer({id: 'mun', type: 'fill', source: 'mun', paint: {'fill-color': colores(), 'fill-antialias': false, 'fill-opacity': z(8, .85, 12, .5, 15, .28)}}, antes);
     mapa.addLayer({id: 'rayas', type: 'fill', source: 'mun', filter: ['==', ['get', 'r'], 1], paint: {'fill-pattern': 'rayas', 'fill-opacity': z(5, .16, 9, .28, 13, .15)}}, antes);
     mapa.addLayer({id: 'lmun', type: 'line', source: 'lin', filter: nivel(0, 3), paint: {'line-color': '#f4ffe9', 'line-opacity': z(5, .28, 8, .5), 'line-width': z(5, .4, 8, .8, 12, 1.4)}}, antes);
     mapa.addLayer({id: 'lpro', type: 'line', source: 'lin', filter: nivel(1), paint: {'line-color': '#fff', 'line-opacity': .6, 'line-width': z(5, .7, 9, 1.6)}}, antes);
     mapa.addLayer({id: 'lcom', type: 'line', source: 'lin', filter: nivel(2), paint: {'line-color': '#fff', 'line-opacity': .95, 'line-width': z(5, 1.5, 9, 2.8)}}, antes);
-    mapa.addLayer({id: 'sobre', type: 'line', source: 'mun', paint: {'line-color': '#fff', 'line-width': 2, 'line-opacity': ['case', ['boolean', ['feature-state', 'sobre'], false], 1, 0]}}, antes);
-    mapa.addLayer({id: 'elegido', type: 'line', source: 'mun', filter: ['==', ['get', 'id'], ''], paint: {'line-color': '#fff', 'line-width': 3.5}}, antes);
+    mapa.addLayer({id: 'sobre', type: 'line', source: 'sobre', paint: {'line-color': '#fff', 'line-width': 2}}, antes);
+    mapa.addLayer({id: 'elegido', type: 'line', source: 'elegido', paint: {'line-color': '#fff', 'line-width': 3.5}}, antes);
     mapa.addLayer({id: 'pun', type: 'circle', source: 'pun', maxzoom: 9.5, paint: {'circle-color': ['get', 'c'], 'circle-radius': ['interpolate', ['linear'], ['zoom'], 4, ['*', .6, ['get', 'r']], 8, ['*', 1.5, ['get', 'r']]], 'circle-opacity': z(7.5, .9, 9.3, 0), 'circle-stroke-opacity': z(7.5, 1, 9.3, 0), 'circle-stroke-color': '#0b0f16', 'circle-stroke-width': 1}}, antes);
     listo = true; pinta();
   });
@@ -107,11 +108,11 @@ async function monta() {
   mapa.on('click', e => { if (!listo) return; const f = bajo(e.point); if (f) { quitaMarca(); eligeCodigo(f.properties.id); } });
   if (matchMedia('(hover:hover)').matches) {
     let ant = null;
-    const fuera = () => { if (ant) mapa.setFeatureState({source: 'mun', id: ant}, {sobre: false}); ant = null; $('tip').hidden = true; mapa.getCanvas().style.cursor = ''; };
+    const fuera = () => { if (ant) mapa.getSource('sobre').setData(contorno('')); ant = null; $('tip').hidden = true; mapa.getCanvas().style.cursor = ''; };
     mapa.on('mousemove', e => {
       if (!listo) return;
       const f = bajo(e.point), id = f?.properties.id; if (!id) return fuera();
-      if (id !== ant) { fuera(); ant = id; mapa.setFeatureState({source: 'mun', id}, {sobre: true}); mapa.getCanvas().style.cursor = 'pointer'; const u = muni.get(id), m = porId.get(u.k); $('tip').replaceChildren(crea('b', u.n), ' ' + dice(m)); }
+      if (id !== ant) { fuera(); ant = id; mapa.getSource('sobre').setData(contorno(id)); mapa.getCanvas().style.cursor = 'pointer'; const u = muni.get(id), m = porId.get(u.k); $('tip').replaceChildren(crea('b', u.n), ' ' + dice(m)); }
       const c = $('tip'); c.hidden = false; c.style.left = Math.max(8, Math.min(e.point.x + 14, innerWidth - c.offsetWidth - 8)) + 'px'; c.style.top = Math.min(e.point.y + 18, innerHeight - c.offsetHeight - 8) + 'px';
     });
     mapa.on('mouseout', fuera); mapa.on('movestart', fuera);
@@ -133,10 +134,10 @@ function pinta() {
   $('leg').replaceChildren(...filas.map(([co, x]) => { const d = crea('div'), i = crea('i'); i.style.background = co; d.append(i, x); return d; }));
   if (modo !== 'num') { const d = crea('div', null, 'ancho'), i = crea('i', null, 'rayas'); d.append(i, 'con rayas: media de los municipios pequeños de su provincia'); $('leg').append(d); }
   $('aviso').textContent = ($('aviso').dataset.fondo ?? '') + (modo === 'tasa' ? `Casos${por()}. ` : modo === 'vari' ? 'Cambio de 2026 respecto a 2025. ' : 'Número de casos. ') + (raro(k) ? 'Hay tan pocos que una tasa por municipio engañaría. ' : '') + 'El color no distingue entre calles.';
-  if (listo) { mapa.setPaintProperty('mun', 'fill-color', colores()); mapa.getSource('pun').setData(puntos()); mapa.setFilter('elegido', ['==', ['get', 'id'], pueblo?.id ?? sel?.id ?? '']); mapa.setLayoutProperty('pun', 'visibility', modo === 'num' ? 'visible' : 'none'); mapa.setLayoutProperty('rayas', 'visibility', modo === 'num' ? 'none' : 'visible'); }
+  if (listo) { mapa.setPaintProperty('mun', 'fill-color', colores()); mapa.getSource('pun').setData(puntos()); mapa.getSource('elegido').setData(contorno(pueblo?.id ?? sel?.id ?? '')); mapa.setLayoutProperty('pun', 'visibility', modo === 'num' ? 'visible' : 'none'); mapa.setLayoutProperty('rayas', 'visibility', modo === 'num' ? 'none' : 'visible'); }
   if (!$('lista').hidden) lista();
   ficha();
-  const u = new URLSearchParams({delito: k, ver: modo}); if (sel) u.set('municipio', sel.id); history.replaceState(null, '', '?' + u);
+  const u = new URLSearchParams({delito: k, ver: modo}); if (sel) u.set('municipio', sel.id); history.replaceState(null, '', '?' + u); $('dash').href = 'dashboard.html?' + u;
 }
 function lista() { $('lista').replaceChildren(...orden().slice(0, 100).map((m, i) => { const b = crea('button'); b.append(crea('span', i + 1), crea('span', m.n), crea('b', txt(m))); b.onclick = () => { quitaMarca(); elige(m, true); }; return b; })); }
 function ficha() {

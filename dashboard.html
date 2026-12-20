@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard de la criminalidad en España</title>
+<meta name="description" content="Delitos registrados en España por comunidad, provincia y municipio, de enero a septiembre de 2026 y 2025.">
+<meta name="theme-color" content="#0f131c">
+<link rel="stylesheet" href="css/estilo.css"><link rel="stylesheet" href="css/dashboard.css">
+</head><body class="dash">
+<header><h1>Dashboard de la criminalidad</h1><nav><a id="vermapa" href="index.html">Ver el mapa</a><a href="metodo.html">Cómo se hace</a></nav></header>
+<main>
+<form id="filtros" aria-label="Filtros">
+<label>Comunidad<select id="ca"></select></label>
+<label>Provincia<select id="prov"></select></label>
+<label>Municipio<select id="mun"></select></label>
+<label>Delito<select id="delito"></select></label>
+<label>Medida<select id="ver"><option value="tasa">Por habitante</option><option value="vari">Variación</option><option value="num">Casos</option></select></label>
+<label>Comparar<select id="nivel"></select></label>
+<label>Tamaño del municipio<select id="tam"><option value="0">Todos</option><option value="50000">Más de 50.000 hab.</option><option value="100000">Más de 100.000 hab.</option><option value="250000">Más de 250.000 hab.</option></select></label>
+<button type="button" id="quitar">Quitar filtros</button>
+</form>
+<div id="titulo" aria-live="polite"><h2 id="ambito"></h2><p id="nota" class="mut"></p></div>
+<section id="kpis" aria-label="Cifras principales"></section>
+<div class="rejilla">
+<section class="tarjeta alta"><h3 id="trank"></h3><p id="srank" class="mut"></p><div id="rank"></div></section>
+<section class="tarjeta"><h3>Casos por tipo de delito</h3><p class="mut">Enero a septiembre de 2026. Pulsa un delito para filtrar.</p><div id="tipos"></div></section>
+<section class="tarjeta"><h3>Qué sube y qué baja</h3><p class="mut clave"><i class="baja"></i>baja <i class="sube"></i>sube, respecto a 2025</p><div id="cambio"></div><p id="pocos" class="mut"></p></section>
+</div>
+<section class="tarjeta"><div class="cab"><h3 id="ttabla"></h3><button type="button" id="csv">Descargar CSV</button></div><div class="rueda" tabindex="0" role="region" aria-labelledby="ttabla"><table id="tabla"></table></div></section>
+<section class="tarjeta"><h3 id="tdet"></h3><div class="rueda" tabindex="0" role="region" aria-labelledby="tdet"><table id="detalle"></table></div></section>
+<p class="mut">Fuentes: Ministerio del Interior (datos de 2026 provisionales) e INE. La tasa necesita al menos 10 casos en 2026 y la variación, 30 en 2025. <a href="metodo.html">Cómo leer las cifras</a>.</p>
+</main>
+<div id="tip" hidden></div>
+<noscript>Este dashboard necesita JavaScript.</noscript>
+<script type="module" src="js/dashboard.js"></script>
+</body></html>
