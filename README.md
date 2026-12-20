@@ -1,6 +1,6 @@
 # Mapa de la criminalidad en España
 
-Mapa web con los delitos registrados en 433 municipios (enero-septiembre de 2026 y 2025), sobre un fondo de calles de OpenStreetMap. Es una web estática: no necesita servidor, compilación ni claves de API.
+Mapa web con los delitos registrados en España (enero-septiembre de 2026 y 2025): 433 municipios con dato propio y, para los demás, la media del resto de su provincia. Va sobre un fondo de calles de OpenStreetMap. Es una web estática: no necesita servidor, compilación ni claves de API.
 
 ## Publicarlo en GitHub Pages
 
@@ -57,6 +57,7 @@ Columnas, primero las del año anterior y después las del actual:
 
 - `delitos.txt`: código INE; robos con violencia, robos con fuerza, hurtos. Las filas `P..` son provincias y `NAC` es el total nacional.
 - `delitos2.txt`: código INE; homicidios, tentativas, lesiones, secuestros, agresión sexual con penetración, resto de delitos sexuales, robos en viviendas, vehículos, drogas, resto convencional, estafas informáticas, otros ciberdelitos, total.
+- `provincias.txt`: código de provincia (`NAC` nacional, `EXT` en el extranjero); habitantes; y las 15 categorías de `js/delitos.js` de cada año.
 - `poblacion.txt`: nombre del INE y habitantes, separados por `;`.
 
 ## Servicios externos
@@ -66,7 +67,7 @@ Columnas, primero las del año anterior y después las del actual:
 
 ## Límites
 
-No hay datos públicos por calle: el color es el de todo el municipio. Lee `metodo.html` antes de sacar conclusiones.
+No hay datos públicos por calle. Los municipios con rayas no tienen cifra propia: muestran la media conjunta de los pequeños de su provincia. Lee `metodo.html` antes de sacar conclusiones.
 
 ## Fuentes y licencias
 

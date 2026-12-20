@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mapa de la criminalidad en España</title>
-<meta name="description" content="Delitos registrados en 433 municipios de España, con datos oficiales de enero a septiembre de 2026 y 2025.">
-<meta name="theme-color" content="#120d0b">
+<meta name="description" content="Delitos registrados en toda España, con datos oficiales por municipio y provincia, de enero a septiembre de 2026 y 2025.">
+<meta name="theme-color" content="#0f131c">
 <link rel="stylesheet" href="vendor/maplibre-gl.css"><link rel="stylesheet" href="css/estilo.css">
 </head><body>
 <div id="mapa" aria-label="Mapa de España"></div>
@@ -13,9 +13,11 @@
 <select id="delito" aria-label="Delito"></select>
 <div class="seg" role="group" aria-label="Medida"><button id="tasa">Por habitante</button><button id="vari">Variación</button><button id="num">Casos</button></div>
 <p id="nac"></p><div id="leg"></div><p id="aviso" class="mut"></p>
+<button id="paleta" class="enlace"></button>
 <button id="verlista" aria-expanded="false">Ver la clasificación</button><div id="lista" hidden></div>
 </section>
 <section id="ficha" class="caja" aria-live="polite" hidden></section>
+<div id="tip" hidden></div>
 <noscript>Este mapa necesita JavaScript.</noscript>
 <script src="vendor/maplibre-gl.js"></script><script type="module" src="js/app.js"></script>
 </body></html>

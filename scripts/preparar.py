@@ -1,4 +1,4 @@
-"""Genera datos/datos.json y datos/municipios.geojson.
+"""Genera datos/datos.json, datos/provincias.json y datos/municipios.json.
 Uso, desde la carpeta scripts:
     npm pack es-atlas && mkdir -p es-atlas && tar xzf es-atlas-*.tgz -C es-atlas
     python3 comprobar.py && python3 preparar.py
@@ -28,18 +28,6 @@ def centro(rs):
     for p,s in zip(q,q[1:]+q[:1]):
         c=p[0]*s[1]-s[0]*p[1];cx+=(p[0]+s[0])*c;cy+=(p[1]+s[1])*c
     return round(cx/6/a,4),round(cy/6/a,4)
-def poligonos(g,ar):
-    ps=g['arcs'] if g['type']=='MultiPolygon' else [g['arcs']];o=[]
-    for p in ps:
-        q=[]
-        for j,ring in enumerate(p):
-            l=[]
-            for i in ring:
-                s=ar[i] if i>=0 else ar[~i][::-1]; l+=s[1:] if l else s
-            if (area(l)<0)==(j==0): l=l[::-1]
-            q.append([[round(x,4),round(y,4)] for x,y in l])
-        o.append(q)
-    return o
 t=json.load(open(A+'municipalities.json'));ar=arcs(t)
 G={x['id']:x for x in t['objects']['municipalities']['geometries'] if x.get('properties')}
 pt=json.load(open(A+'provinces.json'))
@@ -69,12 +57,43 @@ def nice(x):
         m=re.match(r"(.*), (El|La|Los|Las|Les|L'|A|O|el|la|los|las|l')$",y)
         return (m[2][0].upper()+m[2][1:]+('' if m[2][-1]=="'" else ' ')+m[1]) if m else y
     return '/'.join(map(f,x.split('/')))
-mu=[];geo=[]
+mu=[]
 for c in M:
     x,y=centro(rings(G[c],ar))
     mu.append({'id':c,'n':nice(G[c]['properties']['name']),'p':nice(PR[c[:2]]['properties']['name']),'pob':P.get(c),'x':x,'y':y,'d':fila(c)})
-    geo.append({'type':'Feature','properties':{'id':c},'geometry':{'type':'MultiPolygon','coordinates':poligonos(G[c],ar)}})
 J=lambda x:json.dumps(x,ensure_ascii=False,separators=(',',':'))
 open('../datos/datos.json','w').write('[\n'+',\n'.join(map(J,mu))+'\n]\n')
-open('../datos/municipios.geojson','w').write('{"type":"FeatureCollection","features":[\n'+',\n'.join(map(J,geo))+'\n]}\n')
+# Resto de cada provincia = total provincial - municipios con dato propio.
+PV={l.split()[0]:list(map(int,l.split()[1:])) for l in open('fuente/provincias.txt')}
+re_=[]
+for q in sorted(c for c in PV if c.isdigit()):
+    s=[m for m in mu if m['id'][:2]==q]; d=[a-sum(m['d'][i] for m in s) for i,a in enumerate(PV[q][1:])]
+    pob=PV[q][0]-sum(m['pob'] for m in s); num=sum(c[:2]==q for c in G)-len(s)
+    if not num: continue
+    assert min(d)>=0 and pob>0,(q,d,pob)
+    re_.append({'id':'R'+q,'n':'Resto de '+nice(PR[q]['properties']['name']),'p':nice(PR[q]['properties']['name']),'pob':pob,'num':num,'d':d})
+open('../datos/provincias.json','w').write('[\n'+',\n'.join(map(J,re_))+'\n]\n')
+# Limites de todos los municipios en TopoJSON. g: [codigo, nombre, provincia, anillos]; n: por arco, 0 = municipal, 1 = provincial, 2 = autonomico, 3 = costa o frontera exterior.
+CA={p:i for i,l in enumerate('04 11 14 18 21 23 29 41|22 44 50|33|07|35 38|39|05 09 24 34 37 40 42 47 49|02 13 16 19 45|08 17 25 43|03 12 46|06 10|15 27 32 36|28|30|31|01 20 48|26|51|52'.split('|')) for p in l.split()}
+def anillos(g): return g['arcs'] if g['type']=='MultiPolygon' else [g['arcs']]
+usa=collections.defaultdict(list); TG=[g for g in t['objects']['municipalities']['geometries'] if g['id'][:2]!='54']
+for g in TG:
+    for i in {i if i>=0 else ~i for p in anillos(g) for r in p for i in r}: usa[i].append(g['id'])
+prov={g['id']:g['id'][:2] for g in TG if g['id'][:2] in CA}
+pend=[g for g in TG if g['id'] not in prov]   # territorios comunes (53...): se asignan a la provincia con la que mas limitan
+while pend:
+    antes=len(pend)
+    for g in pend[:]:
+        c=collections.Counter(prov[v] for p in anillos(g) for r in p for i in r for v in usa[i if i>=0 else ~i] if v in prov)
+        if c: prov[g['id']]=c.most_common(1)[0][0]; pend.remove(g)
+    assert len(pend)<antes,[g['id'] for g in pend]
+def nivel(i):
+    q={prov[v] for v in usa[i]}
+    return '3' if len(usa[i])<2 else '0' if len(q)==1 else '1' if len({CA[x] for x in q})==1 else '2'
+viejos=sorted(usa); nuevo={v:i for i,v in enumerate(viejos)}
+re_i=lambda i: nuevo[i] if i>=0 else ~nuevo[~i]
+top={'transform':t['transform'],'n':''.join(map(nivel,viejos)),'arcs':[t['arcs'][i] for i in viejos],
+     'g':[[g['id'],nice(g['properties']['name']),prov[g['id']],[[[re_i(i) for i in r] for r in p] for p in anillos(g)]] for g in TG]}
+open('../datos/municipios.json','w').write(J(top)+'\n')
+print(len(re_),'restos provinciales,',len(TG),'recintos')
 print(len(mu),'municipios. Total nacional para js/delitos.js (NAC):',fila('NAC'))
