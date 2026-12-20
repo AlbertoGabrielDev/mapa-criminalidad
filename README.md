@@ -1,0 +1,79 @@
+# Mapa de la criminalidad en España
+
+Mapa web con los delitos registrados en 433 municipios (enero-septiembre de 2026 y 2025), sobre un fondo de calles de OpenStreetMap. Es una web estática: no necesita servidor, compilación ni claves de API.
+
+## Publicarlo en GitHub Pages
+
+1. Crea un repositorio en GitHub. Con el plan gratuito tiene que ser **público**.
+2. Sube **el contenido** de esta carpeta, de modo que `index.html` quede en la raíz del repositorio.
+3. Ve a **Settings > Pages**. En *Source* elige *Deploy from a branch*, la rama `main` y la carpeta `/ (root)`, y guarda.
+4. Espera unos minutos. La dirección aparece en esa misma página.
+
+Desde un ordenador con Git:
+
+```bash
+git init -b main
+git add .
+git commit -m "Mapa de la criminalidad"
+git remote add origin https://github.com/TU-USUARIO/TU-REPOSITORIO.git
+git push -u origin main
+```
+
+## Probarlo en tu ordenador
+
+No funciona abriendo `index.html` con doble clic. Arranca un servidor local y entra en http://localhost:8000
+
+```bash
+python3 -m http.server 8000
+```
+
+## Archivos
+
+| Ruta | Contenido |
+|---|---|
+| `index.html`, `metodo.html` | El mapa y la página de método |
+| `js/app.js` | Mapa, filtros, ficha y buscador. Los ajustes están al principio |
+| `js/delitos.js` | Catálogo de delitos, colores y totales nacionales |
+| `datos/` | Datos y límites municipales que lee la web |
+| `scripts/` | Python para comprobar y regenerar `datos/` |
+| `vendor/` | MapLibre GL JS 5.24.2 |
+
+## Actualizar los datos
+
+1. Cambia las cifras en `scripts/fuente/`. Los archivos siguen el orden de columnas que se describe abajo.
+2. Regenera los datos:
+
+```bash
+cd scripts
+npm pack es-atlas && mkdir -p es-atlas && tar xzf es-atlas-*.tgz -C es-atlas
+python3 comprobar.py   # cada municipio debe sumar el total oficial
+python3 preparar.py
+```
+
+3. Copia en `NAC`, dentro de `js/delitos.js`, el total nacional que imprime `preparar.py`.
+4. Cambia los periodos que aparecen en los textos de `index.html`, `metodo.html` y `js/app.js`.
+
+Columnas, primero las del año anterior y después las del actual:
+
+- `delitos.txt`: código INE; robos con violencia, robos con fuerza, hurtos. Las filas `P..` son provincias y `NAC` es el total nacional.
+- `delitos2.txt`: código INE; homicidios, tentativas, lesiones, secuestros, agresión sexual con penetración, resto de delitos sexuales, robos en viviendas, vehículos, drogas, resto convencional, estafas informáticas, otros ciberdelitos, total.
+- `poblacion.txt`: nombre del INE y habitantes, separados por `;`.
+
+## Servicios externos
+
+- **Calles:** [OpenFreeMap](https://openfreemap.org), gratuito y sin clave. Puede cambiar o cerrar; se sustituye en la constante `FONDO`. Si falla, el mapa sigue mostrando los datos sin calles.
+- **Direcciones:** [Photon](https://photon.komoot.io), gratuito y compartido. Solo se consulta al confirmar una búsqueda. Revisa sus condiciones si el mapa va a tener muchas visitas; se cambia en `DIRECCIONES`.
+
+## Límites
+
+No hay datos públicos por calle: el color es el de todo el municipio. Lee `metodo.html` antes de sacar conclusiones.
+
+## Fuentes y licencias
+
+- Delitos: Ministerio del Interior, balance del tercer trimestre de 2026 (provisional).
+- Población: INE, 1 de enero de 2025.
+- Límites: Instituto Geográfico Nacional (CC BY 4.0), vía [es-atlas](https://github.com/martgnz/es-atlas) (MIT).
+- Calles: © colaboradores de OpenStreetMap (ODbL).
+- MapLibre GL JS: BSD de 3 cláusulas, en `vendor/LICENSE-maplibre.txt`.
+
+El código propio aún no tiene licencia. Si quieres que otros lo reutilicen, añade un archivo `LICENSE`.
