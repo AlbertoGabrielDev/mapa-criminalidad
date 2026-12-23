@@ -1,7 +1,7 @@
 import {TIPOS, LISTA, K, NOM, UNI, CORTES, NAC} from './delitos.js';
+import {estilo} from './fondo.js';
 
 // ---- Ajustes ----
-const FONDO = 'https://tiles.openfreemap.org/styles/dark';   // calles: OpenStreetMap vía OpenFreeMap, sin clave
 const DIRECCIONES = 'https://photon.komoot.io/api/';          // buscador de direcciones, sin clave
 const MIN_VARIACION = 30, MIN_TASA = 10;                      // con menos casos, el dato no es fiable
 const PALETAS = {                                             // [de menos a más, de bajada a subida]
@@ -46,26 +46,6 @@ const orden = () => datos.filter(m => val(m) != null).sort((a, b) => val(b) - va
 
 // ---- Mapa ----
 let mapa, listo = false;
-async function estilo() {
-  try {
-    const r = await fetch(FONDO, {signal: AbortSignal.timeout(8000)}); if (!r.ok) throw r.status;
-    const e = await r.json();
-    for (const c of e.layers) {
-      const tf = c.layout?.['text-field'];
-      if (tf && JSON.stringify(tf).includes('name_en')) c.layout['text-field'] = ['coalesce', ['get', 'name:es'], ['get', 'name']];
-      if (c.type === 'symbol' && c.paint?.['text-color']) { c.paint['text-color'] = c.id.startsWith('place') ? '#ffffff' : '#c3cad8'; c.paint['text-halo-color'] = '#0b0f16'; c.paint['text-halo-width'] = 1.6; }
-      if (c.id === 'background') c.paint['background-color'] = '#10141d';
-      if (c.id === 'water') c.paint['fill-color'] = '#16233b';
-      if (c.id === 'highway_minor') c.paint['line-color'] = '#39404f';        // el estilo original deja las calles casi invisibles
-      if (c.id === 'highway_major_inner' || c.id === 'highway_motorway_inner') c.paint['line-color'] = '#4f586b';
-    }
-    return e;
-  } catch (err) {
-    console.warn('Sin fondo de calles:', err);
-    $('aviso').dataset.fondo = 'No se ha podido cargar el fondo de calles. Los datos sí están completos. ';
-    return {version: 8, sources: {}, layers: [{id: 'fondo', type: 'background', paint: {'background-color': '#16233b'}}]};
-  }
-}
 const margen = () => movil() ? {top: 120, bottom: innerHeight * .48, left: 16, right: 16} : {top: 80, bottom: 30, left: 355, right: 60};
 const puntos = () => { const mx = Math.max(1, ...datos.map(m => tot(m, 1))); return {type: 'FeatureCollection', features: [...datos].sort((a, b) => tot(b, 1) - tot(a, 1)).map(m => ({type: 'Feature', geometry: {type: 'Point', coordinates: [m.x, m.y]}, properties: {id: m.id, c: color(m), r: 2.5 + 30 * Math.sqrt(tot(m, 1) / mx)}}))}; };
 const colores = () => { const g = {}; for (const m of [...datos, ...restos]) (g[color(m)] ??= []).push(m.id); const e = Object.entries(g); return ['match', ['get', 'k'], ...e.flatMap(([c, ids]) => [ids, c]), SIN]; };
@@ -84,7 +64,7 @@ function descomprime(t) {                                      // TopoJSON a Geo
 }
 const contorno = id => ({type: 'FeatureCollection', features: geo.features.filter(f => f.properties.id === id)});   // un solo municipio: resaltar no obliga a rehacer todos
 async function monta() {
-  mapa = new maplibregl.Map({container: 'mapa', style: await estilo(), bounds: PENINSULA, fitBoundsOptions: {padding: margen()}, minZoom: 3, maxZoom: 17, dragRotate: false, pitchWithRotate: false, attributionControl: false});
+  mapa = new maplibregl.Map({container: 'mapa', style: await estilo(() => { $('aviso').dataset.fondo = 'No se ha podido cargar el fondo de calles. Los datos sí están completos. '; }), bounds: PENINSULA, fitBoundsOptions: {padding: margen()}, minZoom: 3, maxZoom: 17, dragRotate: false, pitchWithRotate: false, attributionControl: false});
   mapa.touchZoomRotate.disableRotation();
   mapa.addControl(new maplibregl.AttributionControl({compact: true, customAttribution: 'Datos: <a href="metodo.html">Ministerio del Interior, INE, IGN</a>'}), 'bottom-right');
   mapa.addControl(new maplibregl.NavigationControl({showCompass: false}), 'top-right');

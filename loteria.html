@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mapa de la Lotería de Navidad 2026</title>
+<meta name="description" content="Dónde se vendieron el Gordo, el segundo, el tercero, los cuartos y los quintos premios de la Lotería de Navidad 2026.">
+<meta name="theme-color" content="#0f131c">
+<link rel="stylesheet" href="vendor/maplibre-gl.css"><link rel="stylesheet" href="css/estilo.css"><link rel="stylesheet" href="css/loteria.css">
+</head><body>
+<div id="mapa" aria-label="Mapa de España"></div>
+<header><h1>Lotería de Navidad 2026</h1><nav><a href="index.html">Criminalidad</a><a href="#fuentes" id="verfuentes">Fuentes</a></nav></header>
+<section id="panel" class="caja" aria-label="Premios">
+<p id="resumen"></p>
+<div id="premios" role="group" aria-label="Elige un premio"></div>
+<p id="aviso" class="mut">Datos provisionales de prensa, sin contrastar con Loterías. La lista puede estar incompleta. El mapa muestra dónde se vendió, no cuánto dinero cayó.</p>
+<button id="canarias" class="enlace">Ver Canarias</button>
+<button id="verlista" aria-expanded="false">Ver la lista de lugares</button><div id="lista" hidden></div>
+<details id="fuentes"><summary>Fuentes</summary><ul id="listafuentes"></ul>
+<p class="mut">Los puntos sin dirección conocida van en el centro de la localidad. Direcciones situadas con <a href="https://photon.komoot.io">Photon</a> y OpenStreetMap. No es una página oficial: comprueba tu décimo en <a href="https://www.loteriasyapuestas.es">Loterías y Apuestas del Estado</a>.</p></details>
+</section>
+<section id="ficha" class="caja" aria-live="polite" hidden></section>
+<noscript>Este mapa necesita JavaScript.</noscript>
+<script src="vendor/maplibre-gl.js"></script><script type="module" src="js/loteria.js"></script>
+</body></html>

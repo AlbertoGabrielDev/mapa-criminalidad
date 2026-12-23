@@ -33,6 +33,8 @@ python3 -m http.server 8000
 |---|---|
 | `index.html`, `metodo.html` | El mapa y la página de método |
 | `dashboard.html`, `js/dashboard.js`, `css/dashboard.css` | Dashboard con filtros, gráficos, tablas y descarga en CSV |
+| `loteria.html`, `js/loteria.js`, `css/loteria.css` | Mapa de los premios de la Lotería de Navidad 2026 |
+| `js/fondo.js` | Fondo de calles que comparten los dos mapas |
 | `js/app.js` | Mapa, filtros, ficha y buscador. Los ajustes están al principio |
 | `js/delitos.js` | Catálogo de delitos, colores y totales nacionales |
 | `datos/` | Datos y límites municipales que lee la web |
@@ -63,9 +65,13 @@ Columnas, primero las del año anterior y después las del actual:
 - `provincias.txt`: código de provincia (`NAC` nacional, `EXT` en el extranjero); habitantes; y las 15 categorías de `js/delitos.js` de cada año.
 - `poblacion.txt`: nombre del INE y habitantes, separados por `;`.
 
+## Datos de la lotería
+
+Están en `scripts/fuente/loteria.txt`, una línea por punto de venta. Tras cambiarlos, ejecuta `python3 scripts/preparar_loteria.py`: sitúa los puntos con Photon, comprueba que caen dentro de su municipio y genera `datos/loteria.json`. Son provisionales: proceden de prensa y falta contrastarlos con Loterías y Apuestas del Estado.
+
 ## Servicios externos
 
-- **Calles:** [OpenFreeMap](https://openfreemap.org), gratuito y sin clave. Puede cambiar o cerrar; se sustituye en la constante `FONDO`. Si falla, el mapa sigue mostrando los datos sin calles.
+- **Calles:** [OpenFreeMap](https://openfreemap.org), gratuito y sin clave. Puede cambiar o cerrar; se sustituye en la constante `FONDO` de `js/fondo.js`. Si falla, el mapa sigue mostrando los datos sin calles.
 - **Direcciones:** [Photon](https://photon.komoot.io), gratuito y compartido. Solo se consulta al confirmar una búsqueda. Revisa sus condiciones si el mapa va a tener muchas visitas; se cambia en `DIRECCIONES`.
 
 ## Límites

@@ -1,0 +1,4863 @@
+{
+"Calle Las Boticas, 6, Aranda de Duero": [
+[
+-3.68854,
+41.67114,
+"highway",
+"Calle Las Boticas"
+],
+[
+-3.76776,
+41.73225,
+"building",
+"Calle Las Lilas"
+],
+[
+-3.7706,
+41.73126,
+"building",
+"Calle Las Máquinas"
+],
+[
+-2.59942,
+36.80198,
+"highway",
+"Calle Aranda de Duero"
+],
+[
+-2.45213,
+36.83326,
+"building",
+"Calle Aranda de Duero"
+],
+[
+-3.70079,
+42.33766,
+"building",
+"Calle Aranda de Duero"
+],
+[
+-3.70078,
+42.33761,
+"amenity",
+"Calle Aranda de Duero"
+],
+[
+-3.70085,
+42.3376,
+"shop",
+"Calle Aranda de Duero"
+]
+],
+"Calle José del Toro, 13, Cádiz": [
+[
+-6.29601,
+36.53247,
+"tourism",
+"Calle José del Toro"
+],
+[
+-6.29602,
+36.53239,
+"building",
+"Calle José del Toro"
+],
+[
+-6.29595,
+36.53239,
+"shop",
+"Calle José del Toro"
+]
+],
+"Calle Granada, 5, Málaga": [
+[
+-4.42146,
+36.72151,
+"place",
+"Calle Granada"
+],
+[
+-4.42147,
+36.72152,
+"amenity",
+"Calle Granada"
+],
+[
+-4.31893,
+36.77111,
+"place",
+"Calle Fray Luis de Granada"
+],
+[
+-4.72141,
+36.49236,
+"place",
+"Calle Granada"
+],
+[
+-4.44295,
+36.95352,
+"place",
+"Calle Granada"
+],
+[
+-4.14126,
+36.86221,
+"building",
+"Calle Granada"
+],
+[
+-3.63473,
+37.08799,
+"place",
+"Calle Málaga"
+],
+[
+-3.68906,
+37.22082,
+"place",
+"Calle Málaga"
+]
+],
+"Avenida Julián Besteiro, Plasencia": [
+[
+-6.0763,
+40.03717,
+"highway",
+"Calle Julián Besteiro"
+],
+[
+-6.08007,
+40.03814,
+"highway",
+"Travesía Julián Besteiro"
+],
+[
+-3.75238,
+40.33462,
+"railway",
+"Avenida del Rey Juan Carlos I"
+],
+[
+-6.0787,
+40.03731,
+"amenity",
+"C/ JULIAN BESTEIRO"
+],
+[
+-5.24585,
+36.93425,
+"highway",
+"Avenida de Julián Besteiro"
+],
+[
+-5.25068,
+36.93439,
+"highway",
+"Avenida de Julián Besteiro"
+]
+],
+"Calle Alcalde Luis Pascual, 25, Caudete": [
+[
+-0.98786,
+38.70552,
+"highway",
+"Calle Alcalde Luis Pascual"
+]
+],
+"Plaza Manuel Hernández, 1, Tejina": [
+[
+-1.11847,
+37.97868,
+"place",
+"Plaza de la Enseñanza"
+]
+],
+"Tejina, Santa Cruz de Tenerife": [
+[
+-16.76448,
+28.18635,
+"place",
+"Tejina"
+],
+[
+-16.36361,
+28.53333,
+"place",
+"Tejina"
+],
+[
+-16.35866,
+28.53505,
+"waterway",
+"Presa Tejina"
+],
+[
+-16.35853,
+28.53462,
+"water",
+"Presa Tejina"
+],
+[
+-16.34536,
+28.5341,
+"natural",
+"Mesa de Tejina"
+],
+[
+-16.75014,
+28.19114,
+"natural",
+"Montaña de Tejina"
+],
+[
+-16.75356,
+28.18849,
+"leisure",
+"Monumento Natural de la Montaña de Tejina"
+],
+[
+-16.76337,
+28.19607,
+"waterway",
+"Canal Guía de Isora-Tejina-Altavista"
+]
+],
+"Sort, Lleida": [
+[
+1.12984,
+42.41145,
+"place",
+"Sort"
+],
+[
+0.73367,
+41.54824,
+"landuse",
+"La Sort de Ca la Mestra"
+],
+[
+1.42116,
+42.07818,
+"place",
+"la Sort"
+],
+[
+1.13083,
+42.40336,
+"landuse",
+"Estació Depuradora d'Aigües Residuals Sort"
+],
+[
+1.13073,
+42.42554,
+"place",
+"la Bastida"
+],
+[
+1.12875,
+42.40026,
+"landuse",
+"Cementiri de Sort"
+],
+[
+1.13333,
+42.40383,
+"place",
+"Ribera de Sort"
+],
+[
+0.72525,
+42.00858,
+"place",
+"la Sort Llarga de Montardit"
+]
+],
+"Plasencia, Cáceres": [
+[
+-6.09017,
+40.02992,
+"place",
+"Plasencia"
+],
+[
+-6.04378,
+39.98116,
+"place",
+"Malpartida de Plasencia"
+],
+[
+-6.086,
+40.11195,
+"place",
+"Oliva de Plasencia"
+],
+[
+-6.02782,
+40.13806,
+"place",
+"Villar de Plasencia"
+],
+[
+-6.09963,
+40.02226,
+"railway",
+"Carretera del Ferrocarril"
+],
+[
+-6.09089,
+40.02778,
+"amenity",
+"Avenida de Calvo Sotelo"
+],
+[
+-6.10125,
+39.93762,
+"railway",
+"Carretera de Malpartida de Plasencia a Estación Ferrocarril de Monfragüe"
+],
+[
+-6.01028,
+40.08024,
+"water",
+"Embalse de Jerte - Plasencia"
+]
+],
+"Zaragoza, Zaragoza": [
+[
+-0.91013,
+41.69158,
+"boundary",
+"Zaragoza"
+],
+[
+-0.88094,
+41.65213,
+"place",
+"Zaragoza"
+],
+[
+-1.16951,
+41.84005,
+"place",
+"Zaragoza"
+],
+[
+-1.0379,
+41.66297,
+"aeroway",
+"Calle de Palermo"
+],
+[
+-0.91132,
+41.65876,
+"building",
+"Calle de la Rioja"
+],
+[
+-0.91139,
+41.65857,
+"railway",
+"Calle de la Rioja"
+],
+[
+-0.9751,
+41.63303,
+"highway",
+"Cuarto Cinturón de Zaragoza"
+],
+[
+-0.95784,
+41.61873,
+"highway",
+"Cuarto Cinturón de Zaragoza"
+]
+],
+"Socuéllamos, Ciudad Real": [
+[
+-2.79046,
+39.2834,
+"place",
+"Socuéllamos"
+],
+[
+-2.77539,
+39.27854,
+"railway",
+"Calle Albacete"
+],
+[
+-3.92937,
+38.97676,
+"highway",
+"Calle Socuéllamos"
+],
+[
+-2.80364,
+39.28262,
+"landuse",
+"Parking caravanas Socuellamos"
+],
+[
+-2.78847,
+39.28688,
+"highway",
+"Calle Ciudad Real"
+],
+[
+-2.99465,
+39.34993,
+"highway",
+"Camino de Socuéllamos a Campo de Criptana"
+],
+[
+-3.01177,
+39.16913,
+"highway",
+"Calle Socuéllamos"
+],
+[
+-2.93882,
+39.35065,
+"highway",
+"Camino de Socuéllamos a Campo de Criptana"
+]
+],
+"Valdepeñas, Ciudad Real": [
+[
+-3.38474,
+38.75946,
+"place",
+"Valdepeñas"
+],
+[
+-3.39614,
+38.76328,
+"railway",
+"Paseo de la Estación"
+],
+[
+-3.39701,
+38.76885,
+"highway",
+"Calle Ciudad Real"
+],
+[
+-3.39591,
+38.76983,
+"highway",
+"Calle Ciudad Real"
+],
+[
+-3.91771,
+38.97879,
+"highway",
+"Avenida de Valdepeñas"
+],
+[
+-3.9179,
+38.97993,
+"shop",
+"Avenida de Valdepeñas"
+]
+],
+"La Roda, Albacete": [
+[
+-2.15816,
+39.20702,
+"place",
+"La Roda"
+],
+[
+-2.16292,
+39.19932,
+"railway",
+"Avenida Juan García y González"
+],
+[
+-2.104,
+39.18833,
+"highway",
+"Camino del Sureste Albacete-La Roda"
+],
+[
+-2.11896,
+39.19411,
+"highway",
+"Camino de Levante Albacete-La Roda"
+],
+[
+-1.87031,
+38.99991,
+"highway",
+"Calle La Roda"
+],
+[
+-1.86964,
+39.00083,
+"highway",
+"Calle La Roda"
+],
+[
+-1.87055,
+38.99976,
+"highway",
+"Calle La Roda"
+],
+[
+-2.05134,
+39.14389,
+"amenity",
+"A-31"
+]
+],
+"Toledo, Toledo": [
+[
+-4.02426,
+39.85589,
+"place",
+"Toledo"
+],
+[
+-4.22734,
+40.06263,
+"place",
+"Portillo de Toledo"
+],
+[
+-3.85437,
+39.75382,
+"place",
+"Almonacid de Toledo"
+],
+[
+-3.99151,
+39.79831,
+"place",
+"Burguillos de Toledo"
+],
+[
+-4.12622,
+39.98391,
+"place",
+"Villamiel de Toledo"
+],
+[
+-4.02364,
+39.85736,
+"amenity",
+"Plaza del Ayuntamiento"
+],
+[
+-4.10135,
+39.78843,
+"place",
+"Toledo"
+],
+[
+-4.0205,
+39.85801,
+"historic",
+"Cuesta de Carlos V"
+]
+],
+"Santa Cruz de la Zarza, Toledo": [
+[
+-3.18864,
+39.98127,
+"place",
+"Santa Cruz de la Zarza"
+],
+[
+-3.18697,
+39.98482,
+"amenity",
+"Subida de Santiago"
+],
+[
+-3.1883,
+39.98927,
+"landuse",
+"Cementerio de Santa Cruz de la Zarza"
+],
+[
+-3.17559,
+39.96268,
+"boundary",
+"Zona Básica de Salud de Santa Cruz de la Zarza"
+],
+[
+-3.11181,
+39.92958,
+"highway",
+"Camino de Santa Cruz de la Zarza a Horcajo de Santiago"
+],
+[
+-3.17646,
+39.85749,
+"highway",
+"Camino de Santa Cruz de la Zarza a Corral de Almaguer"
+],
+[
+-3.15724,
+39.99117,
+"highway",
+"Camino de Santa Cruz de la Zarza a Zarza de Tajo"
+],
+[
+-3.18743,
+39.96882,
+"highway",
+"Camino de Santa Cruz de la Zarza a Corral de Almaguer"
+]
+],
+"Badajoz, Badajoz": [
+[
+-6.97011,
+38.87819,
+"place",
+"Badajoz"
+],
+[
+-6.98162,
+38.89073,
+"railway",
+"Cáceres a Badajoz"
+],
+[
+-6.22096,
+38.6963,
+"place",
+"Badajoz"
+],
+[
+-6.81932,
+38.89095,
+"aeroway",
+"Carretera de Extremadura"
+],
+[
+-6.819,
+38.89403,
+"aeroway",
+"Carretera del aeropuerto"
+],
+[
+-6.96858,
+38.88317,
+"tourism",
+"Calle Suárez de Figueroa"
+],
+[
+-7.02683,
+38.88233,
+"amenity",
+"Avenida Comendador Rui Nabeiro"
+],
+[
+-16.44437,
+28.30299,
+"waterway",
+"Barranco de Badajoz"
+]
+],
+"Bilbao, Bizkaia": [
+[
+-2.935,
+43.263,
+"place",
+"Bilbao"
+],
+[
+-2.93406,
+43.26843,
+"tourism",
+"Lehendakari Leizaola kalea"
+],
+[
+-2.9381,
+43.26546,
+"tourism",
+"Museo plaza"
+],
+[
+-2.93213,
+43.262,
+"office",
+"Astarloa kalea"
+],
+[
+-2.93781,
+43.26857,
+"amenity",
+"Abandoibarra etorbidea"
+],
+[
+-2.93725,
+43.26076,
+"place",
+"Bizkaia plaza"
+],
+[
+-2.93725,
+43.26076,
+"place",
+"Bizkaia plaza"
+],
+[
+-2.94039,
+43.26949,
+"waterway",
+"Ría de Bilbao"
+]
+],
+"Santurtzi, Bizkaia": [
+[
+-3.03188,
+43.32875,
+"place",
+"Santurtzi"
+],
+[
+-3.0296,
+43.32863,
+"railway",
+"Victoria Erreginaren pasealekua"
+],
+[
+-3.02961,
+43.32854,
+"railway",
+"Santurtziko parkea"
+],
+[
+-3.03429,
+43.32885,
+"railway",
+"Habana Ontzia kalea"
+],
+[
+-3.03624,
+43.33053,
+"railway",
+"Juan XXIII kalea"
+],
+[
+-3.03627,
+43.33052,
+"railway",
+"Juan XXIII kalea"
+],
+[
+-3.05307,
+43.33903,
+"landuse",
+"Santurtziko zentral termikoa"
+],
+[
+-3.0316,
+43.32896,
+"leisure",
+"Santurtziko parkea"
+]
+],
+"Santander, Cantabria": [
+[
+-3.81003,
+43.46189,
+"place",
+"Santander"
+],
+[
+-4.08784,
+43.15957,
+"place",
+"Cantabria"
+],
+[
+-4.08784,
+43.15957,
+"place",
+"Cantabria"
+],
+[
+-3.80188,
+43.4715,
+"amenity",
+"Avenida de los Castros"
+],
+[
+-3.79733,
+43.46385,
+"office",
+"Calle de Bonifaz"
+],
+[
+-3.82427,
+43.42693,
+"aeroway",
+"Carretera del Aeropuerto"
+],
+[
+-3.80779,
+43.46047,
+"building",
+"Calle de Somorrostro"
+],
+[
+-3.81102,
+43.4583,
+"building",
+"Calle de Castilla"
+]
+],
+"Muriedas, Cantabria": [
+[
+-3.85841,
+43.43142,
+"place",
+"Muriedas"
+],
+[
+-3.85408,
+43.42138,
+"tourism",
+"Calle de los Héroes del Dos de Mayo"
+],
+[
+-3.84782,
+43.42759,
+"landuse",
+"Terminal de Muriedas"
+],
+[
+-3.85873,
+43.41575,
+"landuse",
+"Cementerio de Muriedas"
+],
+[
+-4.05223,
+43.34132,
+"place",
+"Plaza de Mauro Muriedas"
+],
+[
+-4.05223,
+43.34132,
+"place",
+"Plaza de Mauro Muriedas"
+],
+[
+-3.85396,
+43.42698,
+"highway",
+"Urbanización Muriedas Jardines"
+],
+[
+-4.052,
+43.34136,
+"highway",
+"Plaza de Mauro Muriedas"
+]
+],
+"Dénia, Alacant/Alicante": [
+[
+0.10611,
+38.84084,
+"place",
+"Dénia"
+],
+[
+0.10383,
+38.83761,
+"highway",
+"Avinguda d'Alacant"
+],
+[
+-0.47356,
+38.35454,
+"highway",
+"Avinguda de Dénia"
+],
+[
+-0.44023,
+38.3883,
+"highway",
+"Avinguda de Dénia"
+],
+[
+0.11271,
+38.8394,
+"railway",
+"Carrer de Manuel Lattur"
+],
+[
+0.10749,
+38.843,
+"building",
+"Esplanada del Palau"
+],
+[
+0.11668,
+38.84437,
+"waterway",
+"Varadero Port Denia"
+],
+[
+0.11984,
+38.80779,
+"natural",
+"la Creueta de Dénia"
+]
+],
+"Santa Pola, Alacant/Alicante": [
+[
+-0.55555,
+38.19236,
+"place",
+"Santa Pola"
+],
+[
+-0.48212,
+38.16649,
+"place",
+"Tabarca"
+],
+[
+-0.47317,
+38.16492,
+"place",
+"Illa de Tabarca"
+],
+[
+-0.52654,
+38.22985,
+"place",
+"Gran Alacant"
+],
+[
+-0.49569,
+38.36101,
+"highway",
+"Carrer de Santa Pola"
+],
+[
+-0.49184,
+38.33732,
+"highway",
+"Carrer del Far del Cap de Santa Pola"
+],
+[
+-0.63426,
+38.18305,
+"leisure",
+"Parc Natural de les Salines de Santa Pola"
+],
+[
+-0.50967,
+38.20303,
+"natural",
+"Cap de Santa Pola"
+]
+],
+"Almería, Almería": [
+[
+-2.31203,
+36.86857,
+"boundary",
+"Almería"
+],
+[
+-2.56677,
+36.95745,
+"place",
+"Alhama de Almería"
+],
+[
+-2.43986,
+36.88361,
+"place",
+"Huércal de Almería"
+],
+[
+-2.18851,
+37.29831,
+"place",
+"Almería"
+],
+[
+-2.45611,
+36.83449,
+"railway",
+"Carretera Sierra Alhamilla"
+],
+[
+-2.372,
+36.84399,
+"aeroway",
+"Carretera Níjar"
+],
+[
+-2.40571,
+36.82981,
+"amenity",
+"Calle Rafael Escuredo"
+],
+[
+-2.52947,
+37.06755,
+"leisure",
+"Paraje Natural del Desierto de Tabernas"
+]
+],
+"Almería": [
+[
+-2.31203,
+36.86857,
+"boundary",
+"Almería"
+],
+[
+-2.18851,
+37.29831,
+"place",
+"Almería"
+],
+[
+-2.45611,
+36.83449,
+"railway",
+"Carretera Sierra Alhamilla"
+],
+[
+-2.46281,
+36.84142,
+"place",
+"Almería"
+],
+[
+-2.07582,
+37.14536,
+"highway",
+"Almería"
+],
+[
+-3.61932,
+37.48131,
+"highway",
+"Almería"
+],
+[
+-2.45471,
+36.83502,
+"railway",
+"Carretera Sierra Alhamilla"
+],
+[
+-6.10139,
+36.69773,
+"highway",
+"Calle Almería"
+]
+],
+"Barcelona, Barcelona": [
+[
+2.17707,
+41.38258,
+"place",
+"Barcelona"
+],
+[
+2.16348,
+41.38686,
+"amenity",
+"Carrer de Balmes"
+],
+[
+2.03118,
+41.75787,
+"place",
+"Barcelona"
+],
+[
+2.15932,
+41.33879,
+"landuse",
+"Port de Barcelona"
+],
+[
+2.17731,
+41.38241,
+"amenity",
+"Plaça de Sant Jaume"
+],
+[
+2.16624,
+41.38369,
+"tourism",
+"Plaça de Joan Coromines"
+],
+[
+2.16624,
+41.38369,
+"amenity",
+"Plaça de Joan Coromines"
+],
+[
+2.13996,
+41.37901,
+"building",
+"Vestíbul de l'AVE"
+]
+],
+"Cornellà de Llobregat, Barcelona": [
+[
+2.07062,
+41.35572,
+"place",
+"Cornellà de Llobregat"
+],
+[
+2.07646,
+41.34786,
+"building",
+"Splau parking"
+],
+[
+2.05055,
+41.35028,
+"railway",
+"Línia Llobregat-Anoia"
+],
+[
+2.07759,
+41.35211,
+"railway",
+"Carrer de la Verge de Montserrat"
+],
+[
+2.06659,
+41.35197,
+"railway",
+"Passatge del Transformador"
+],
+[
+2.07759,
+41.35208,
+"railway",
+"Carrer de la Verge de Montserrat"
+],
+[
+2.05038,
+41.35024,
+"railway",
+"Línia Llobregat-Anoia"
+],
+[
+2.06659,
+41.35194,
+"railway",
+"Passatge del Transformador"
+]
+],
+"Barbate, Cádiz": [
+[
+-5.91928,
+36.1924,
+"place",
+"Barbate"
+],
+[
+-6.27197,
+36.51014,
+"highway",
+"Calle Barbate"
+],
+[
+-6.27631,
+36.5177,
+"highway",
+"Calle Barbate"
+],
+[
+-6.27408,
+36.51386,
+"highway",
+"Calle Barbate"
+],
+[
+-6.27327,
+36.51117,
+"highway",
+"Calle Barbate"
+],
+[
+-5.85728,
+36.27095,
+"waterway",
+"Río Barbate"
+],
+[
+-5.7427,
+36.37531,
+"waterway",
+"Presa de Barbate"
+],
+[
+-5.69892,
+36.39431,
+"water",
+"Embalse de Barbate"
+]
+],
+"Getafe, Madrid": [
+[
+-3.73318,
+40.30706,
+"place",
+"Getafe"
+],
+[
+-3.72488,
+40.31509,
+"amenity",
+"Calle Madrid"
+],
+[
+-3.59491,
+40.18389,
+"boundary",
+"Diócesis de Getafe"
+],
+[
+-3.73403,
+40.31,
+"railway",
+"Paseo Doctor Fleming"
+],
+[
+-3.73732,
+40.28834,
+"railway",
+"Calle Toledo"
+],
+[
+-3.73752,
+40.28826,
+"building",
+"Calle Toledo"
+],
+[
+-3.70758,
+40.30551,
+"railway",
+"Paseo de John Lennon"
+],
+[
+-3.72178,
+40.29672,
+"aeroway",
+"Base Aérea de Getafe"
+]
+],
+"Ronda, Málaga": [
+[
+-5.16659,
+36.74213,
+"place",
+"Ronda"
+],
+[
+-4.50754,
+36.64061,
+"highway",
+"Ronda Oeste de Málaga"
+],
+[
+-4.49296,
+36.64406,
+"highway",
+"Ronda Oeste de Málaga"
+],
+[
+-5.17807,
+36.67721,
+"place",
+"Serranía de Ronda"
+],
+[
+-5.16196,
+36.74859,
+"railway",
+"Avenida de Andalucía"
+],
+[
+-5.16709,
+36.74236,
+"leisure",
+"Calle Virgen de la Paz"
+],
+[
+-5.00019,
+36.73391,
+"natural",
+"Peñón de Ronda"
+],
+[
+-5.00908,
+36.71562,
+"natural",
+"SERRANÍA DE RONDA"
+]
+],
+"Soria, Soria": [
+[
+-2.4642,
+41.76338,
+"place",
+"Soria"
+],
+[
+-2.20068,
+41.68179,
+"place",
+"Almenar de Soria"
+],
+[
+-2.09098,
+41.63021,
+"place",
+"Torrubia de Soria"
+],
+[
+-2.84037,
+41.64203,
+"place",
+"Rioseco de Soria"
+],
+[
+-2.3559,
+41.86467,
+"place",
+"Los Villares de Soria"
+],
+[
+-2.12091,
+41.63514,
+"place",
+"Portillo de Soria"
+],
+[
+-2.41492,
+41.86653,
+"place",
+"Fuentelsaz de Soria"
+],
+[
+-2.98227,
+41.31139,
+"place",
+"Retortillo de Soria"
+]
+],
+"Sant Carles de la Ràpita, Tarragona": [
+[
+0.49062,
+40.71521,
+"highway",
+"Carrer de Sant Carles de la Ràpita"
+],
+[
+0.5795,
+40.70435,
+"highway",
+"Avinguda de Sant Carles de la Ràpita"
+],
+[
+0.66007,
+40.62818,
+"amenity",
+"Camí Canal de Sant Pere"
+],
+[
+0.59501,
+40.62497,
+"highway",
+"Carrer de Sant Josep"
+],
+[
+0.58586,
+40.62358,
+"tourism",
+"Carrer del Doctor Torné"
+],
+[
+0.589,
+40.61663,
+"amenity",
+"Carrer de Sant Isidre"
+]
+],
+"Sant Carles de la Ràpita": [
+[
+2.20854,
+41.58976,
+"highway",
+"Carrer de Sant Carles de la Ràpita"
+],
+[
+0.5795,
+40.70435,
+"highway",
+"Avinguda de Sant Carles de la Ràpita"
+],
+[
+0.49062,
+40.71521,
+"highway",
+"Carrer de Sant Carles de la Ràpita"
+],
+[
+2.69453,
+39.79798,
+"highway",
+"Passeig de la Ràpita de Sant Carles"
+],
+[
+0.66007,
+40.62818,
+"amenity",
+"Camí Canal de Sant Pere"
+],
+[
+2.21044,
+41.58987,
+"highway",
+"Passeig de Sant Valerià"
+],
+[
+0.59501,
+40.62497,
+"highway",
+"Carrer de Sant Josep"
+],
+[
+0.58586,
+40.62358,
+"tourism",
+"Carrer del Doctor Torné"
+]
+],
+"Adra, Almería": [
+[
+-3.02036,
+36.74883,
+"place",
+"Adra"
+],
+[
+-3.01787,
+36.81253,
+"waterway",
+"Río Adra"
+],
+[
+-2.94984,
+36.75247,
+"boundary",
+"Zona de protección de la Reserva Natural de la Albufera de Adra"
+],
+[
+-2.94984,
+36.75247,
+"leisure",
+"Zona de protección de la Reserva Natural de la Albufera de Adra"
+],
+[
+-3.03097,
+36.74798,
+"man_made",
+"Calle Cuesta del Faro Alto"
+],
+[
+-2.44838,
+36.83256,
+"highway",
+"Calle Adra"
+],
+[
+-3.01368,
+36.74666,
+"highway",
+"Calle la Voz de Almería"
+],
+[
+-3.01223,
+36.74942,
+"highway",
+"Carretera de Almería"
+]
+],
+"Huércal-Overa, Almería": [
+[
+-1.94507,
+37.3896,
+"place",
+"Huércal-Overa"
+],
+[
+-1.93503,
+37.38708,
+"natural",
+"Cerro del Castillo de Huercal Overa"
+],
+[
+-1.96661,
+37.41537,
+"place",
+"Polígono Industrial de Huércal-Overa"
+],
+[
+-1.94731,
+37.38533,
+"landuse",
+"Cementerio Municipal Huércal-Overa"
+],
+[
+-1.91499,
+37.41299,
+"highway",
+"Carretera de Huércal-Overa a Pulpí"
+],
+[
+-1.9951,
+37.41671,
+"highway",
+"Carretera de Taberno a Huércal-Overa"
+],
+[
+-1.7499,
+37.40687,
+"highway",
+"Carretera de Huércal-Overa"
+],
+[
+-1.78664,
+37.41968,
+"highway",
+"Carretera de Huércal-Overa a Pulpí"
+]
+],
+"Gijón, Asturias": [
+[
+-5.66275,
+43.54494,
+"place",
+"Gijón / Xixón"
+],
+[
+-5.69716,
+43.53537,
+"railway",
+"Estacion de La Calzada"
+],
+[
+-5.67563,
+43.53773,
+"railway",
+"Plaza del decano Eduardo Ibaseta"
+],
+[
+-5.67404,
+43.54056,
+"tourism",
+"Plaza de la Estación del Norte"
+],
+[
+-5.68111,
+43.49765,
+"leisure",
+"Carretera de Mareo a Granda"
+],
+[
+-5.79328,
+43.61355,
+"tourism",
+"Calle Gijón"
+],
+[
+-5.67699,
+43.5421,
+"tourism",
+"Calle Poniente"
+],
+[
+-5.63388,
+43.53815,
+"natural",
+"Laguna del Pueblo de Asturias"
+]
+],
+"Lugones, Asturias": [
+[
+-5.81212,
+43.40437,
+"railway",
+"Accesos de la Estación"
+],
+[
+-5.80816,
+43.40094,
+"boundary",
+"Lugones / Llugones"
+],
+[
+-5.63056,
+43.09331,
+"place",
+"Lugones"
+],
+[
+-5.81048,
+43.40277,
+"place",
+"Lugones / Llugones"
+],
+[
+-5.8222,
+43.40592,
+"landuse",
+"Cementerio de Lugones"
+],
+[
+-5.81804,
+43.4121,
+"landuse",
+"Arqueros de Lugones Teresa Valdés (ARLUTEVA)"
+],
+[
+-5.71922,
+43.4881,
+"highway",
+"Carretera Lugones - Porceyo"
+],
+[
+-5.79137,
+43.42076,
+"highway",
+"Carretera Lugones - Porceyo"
+]
+],
+"Pravia, Asturias": [
+[
+-6.14915,
+43.48209,
+"boundary",
+"Pravia"
+],
+[
+-6.11062,
+43.49114,
+"railway",
+"Calle Ramón Suárez Pazos"
+],
+[
+-6.1139,
+43.48959,
+"place",
+"Pravia"
+],
+[
+-6.08721,
+43.55209,
+"railway",
+"Calle de Casto Plasencia"
+],
+[
+-5.97995,
+43.43862,
+"place",
+"Pravia"
+],
+[
+-6.11221,
+43.48713,
+"landuse",
+"Pravia"
+],
+[
+-6.1175,
+43.5025,
+"landuse",
+"Cementerio Municipal de Pravia"
+],
+[
+-5.77928,
+43.25531,
+"highway",
+"Cai Pravia"
+]
+],
+"Badalona, Barcelona": [
+[
+2.24825,
+41.44935,
+"place",
+"Badalona"
+],
+[
+2.2491,
+41.44571,
+"railway",
+"Plaça de Roca i Pi"
+],
+[
+2.23199,
+41.4425,
+"leisure",
+"Carrer de Ponent"
+],
+[
+2.24422,
+41.44896,
+"railway",
+"Carrer de la Creu"
+],
+[
+2.2442,
+41.44898,
+"railway",
+"Carrer de la Creu"
+],
+[
+2.24425,
+41.44894,
+"railway",
+"Carrer de la Creu"
+],
+[
+2.24425,
+41.44894,
+"emergency",
+"Carrer de la Creu"
+],
+[
+2.2442,
+41.44898,
+"emergency",
+"Carrer de la Creu"
+]
+],
+"Calella, Barcelona": [
+[
+2.65761,
+41.61329,
+"place",
+"Calella"
+],
+[
+2.66657,
+41.61471,
+"railway",
+"Carrer d'Anselm Clavè"
+],
+[
+2.6464,
+41.60814,
+"man_made",
+"Carretera de Sant Pol de Mar"
+],
+[
+2.64197,
+41.60773,
+"building",
+"Carretera de Sant Pol de Mar"
+],
+[
+2.6572,
+41.61512,
+"building",
+"Carrer Romani"
+],
+[
+2.63871,
+41.62934,
+"waterway",
+"Riera de Calella"
+],
+[
+2.65296,
+41.61654,
+"waterway",
+"Riera de Calella"
+],
+[
+2.64376,
+41.62668,
+"waterway",
+"Riera de Calella"
+]
+],
+"Esplugues de Llobregat, Barcelona": [
+[
+2.08863,
+41.37781,
+"place",
+"Esplugues de Llobregat"
+],
+[
+2.09599,
+41.37679,
+"highway",
+"Ronda de Dalt"
+],
+[
+2.09243,
+41.37033,
+"highway",
+"Ronda de Dalt"
+]
+],
+"Medina Sidonia, Cádiz": [
+[
+-5.92727,
+36.45767,
+"place",
+"Medina Sidonia"
+],
+[
+-5.92879,
+36.46078,
+"landuse",
+"Medina Sidonia"
+],
+[
+-6.27527,
+36.51292,
+"highway",
+"Calle Medina Sidonia"
+],
+[
+-6.35333,
+36.77638,
+"building",
+"Plaza de los Condes de Niebla"
+],
+[
+-6.01958,
+36.57168,
+"natural",
+"Cañada Real de Lomo Pardo o Medina Sidonia"
+],
+[
+-5.34053,
+36.17099,
+"leisure",
+"Plazoleta Medina Sidonia"
+],
+[
+-6.12159,
+36.67186,
+"leisure",
+"Parque Medina Sidonia"
+],
+[
+-5.37736,
+36.17801,
+"leisure",
+"Plaza Duque de Medina Sidonia"
+]
+],
+"A Coruña, A Coruña": [
+[
+-8.41385,
+43.34546,
+"place",
+"A Coruña"
+],
+[
+-8.40995,
+43.35252,
+"railway",
+"Avenida do Ferrocarril"
+],
+[
+-8.40997,
+43.35247,
+"building",
+"Avenida do Ferrocarril"
+],
+[
+-8.4382,
+43.34715,
+"landuse",
+"Alcoa - A Coruña"
+],
+[
+-8.58051,
+43.15399,
+"boundary",
+"A Coruña"
+],
+[
+-8.41145,
+43.33279,
+"amenity",
+"Elviña"
+],
+[
+-8.40846,
+43.32714,
+"amenity",
+"Zapateira"
+],
+[
+-8.37961,
+43.30026,
+"aeroway",
+"Avenida de Alvedro"
+]
+],
+"Salt, Girona": [
+[
+2.79499,
+41.97417,
+"place",
+"Salt"
+],
+[
+2.97083,
+42.41722,
+"historic",
+"Camí de Sant Climent Sescebes a Mirapols"
+],
+[
+2.27478,
+42.15271,
+"waterway",
+"Salt del Molinot"
+],
+[
+2.96521,
+41.84826,
+"waterway",
+"Salt del Llop"
+],
+[
+2.45438,
+42.08155,
+"waterway",
+"Salt de l'Olla"
+],
+[
+2.5855,
+42.32371,
+"waterway",
+"Salt de la Capa"
+],
+[
+2.63191,
+42.0398,
+"waterway",
+"Salt i Gorg de les Bruixes"
+],
+[
+2.54237,
+42.07312,
+"waterway",
+"Salt del Molí dels Murris"
+]
+],
+"Foz, Lugo": [
+[
+-7.31628,
+43.58262,
+"place",
+"Foz"
+],
+[
+-7.27218,
+43.56092,
+"railway",
+"Foz"
+],
+[
+-7.51186,
+42.93877,
+"highway",
+"Ponte da Foz"
+],
+[
+-7.2603,
+43.566,
+"highway",
+"Rúa de Lugo"
+],
+[
+-7.25412,
+43.55924,
+"natural",
+"Ría de Foz"
+],
+[
+-7.26186,
+43.56913,
+"place",
+"Foz"
+],
+[
+-7.25216,
+43.55305,
+"leisure",
+"ZEPA Ría de Foz"
+],
+[
+-7.26185,
+43.56959,
+"landuse",
+"Cemiterio Municipal de Foz"
+]
+],
+"Madrid, Madrid": [
+[
+-3.70351,
+40.41678,
+"place",
+"Madrid"
+],
+[
+-3.77156,
+40.52483,
+"place",
+"Comunidad de Madrid"
+],
+[
+-3.70382,
+40.42045,
+"amenity",
+"Gran Vía"
+],
+[
+-3.57337,
+40.49523,
+"aeroway",
+"Aeropuerto Adolfo Suárez Madrid-Barajas"
+],
+[
+-3.69496,
+40.54538,
+"amenity",
+"Carretera de Cantoblanco"
+],
+[
+-3.71362,
+40.41674,
+"tourism",
+"Plaza de la Armería"
+],
+[
+-3.69069,
+40.41149,
+"leisure",
+"Plaza Murillo"
+],
+[
+-3.87584,
+40.49331,
+"place",
+"Las Rozas de Madrid"
+]
+],
+"Majadahonda, Madrid": [
+[
+-3.87235,
+40.47284,
+"place",
+"Majadahonda"
+],
+[
+-3.88736,
+40.47743,
+"landuse",
+"Carretera Villanueva del Pardillo"
+],
+[
+-3.86801,
+40.47642,
+"amenity",
+"Calle Costa Rica"
+],
+[
+-3.57692,
+40.37536,
+"highway",
+"Calle de Majadahonda"
+],
+[
+-3.5757,
+40.37681,
+"highway",
+"Calle de Majadahonda"
+],
+[
+-3.86149,
+40.45779,
+"amenity",
+"Calle Moreras"
+],
+[
+-3.86139,
+40.45774,
+"amenity",
+"Calle Moreras"
+],
+[
+-3.85989,
+40.45851,
+"leisure",
+"Carretera de Pozuelo a Majadahonda"
+]
+],
+"Valdemoro, Madrid": [
+[
+-3.67741,
+40.19023,
+"place",
+"Valdemoro"
+],
+[
+-3.66466,
+40.19601,
+"railway",
+"Paseo de la Estación"
+],
+[
+-3.65848,
+40.22012,
+"place",
+"Centro Penitenciario Madrid III"
+],
+[
+-3.67013,
+40.17458,
+"amenity",
+"Calle Gaspar Bravo de Sobremonte"
+],
+[
+-3.65897,
+40.21966,
+"amenity",
+"Autovía Villaviciosa - Arganda"
+],
+[
+-3.65032,
+40.76373,
+"waterway",
+"Arroyo de Valdemoro"
+],
+[
+-3.6681,
+40.75538,
+"waterway",
+"Arroyo de Valdemoro"
+],
+[
+-3.83389,
+40.25296,
+"highway",
+"Calle de Valdemoro"
+]
+],
+"Molina de Segura, Murcia": [
+[
+-1.20953,
+38.05723,
+"place",
+"Molina de Segura"
+],
+[
+-1.19761,
+38.05479,
+"boundary",
+"Molina de Segura"
+],
+[
+-1.14799,
+38.0275,
+"highway",
+"Avenida Molina de Segura"
+],
+[
+-1.11678,
+37.99118,
+"highway",
+"Calle Molina de Segura"
+],
+[
+-1.14646,
+38.02645,
+"highway",
+"Avenida Molina de Segura"
+],
+[
+-1.11442,
+37.99231,
+"highway",
+"Calle Molina de Segura"
+],
+[
+-1.19316,
+38.06505,
+"waterway",
+"Nuevo Canal de Murcia"
+],
+[
+-1.17921,
+38.07763,
+"waterway",
+"Canal de Murcia"
+]
+],
+"San Pedro del Pinatar, Murcia": [
+[
+-0.78549,
+37.83149,
+"boundary",
+"San Pedro del Pinatar"
+],
+[
+-0.79024,
+37.83389,
+"place",
+"San Pedro del Pinatar"
+],
+[
+-0.79087,
+37.83328,
+"boundary",
+"San Pedro del Pinatar"
+],
+[
+-1.1484,
+37.99737,
+"highway",
+"Avenida San Pedro del Pinatar"
+],
+[
+-0.76449,
+37.81332,
+"leisure",
+"ZEPA Salinas y Arenales de San Pedro del Pinatar"
+],
+[
+-0.79838,
+37.8314,
+"landuse",
+"Cementerio de San Pedro del Pinatar"
+],
+[
+-1.1818,
+38.03172,
+"highway",
+"Calle San Pedro del Pinatar"
+],
+[
+-0.9837,
+37.85604,
+"highway",
+"Calle San Pedro del Pinatar"
+]
+],
+"Ourense, Ourense": [
+[
+-7.85718,
+42.34389,
+"place",
+"Ourense"
+],
+[
+-7.87313,
+42.35075,
+"railway",
+"Acceso autobuses"
+],
+[
+-7.87315,
+42.35071,
+"railway",
+"Rúa de Eulogio Gómez Franqueira"
+],
+[
+-7.873,
+42.35084,
+"railway",
+"Rúa de Eulogio Gómez Franqueira"
+],
+[
+-7.53712,
+42.19396,
+"place",
+"Ourense"
+],
+[
+-7.86547,
+42.33678,
+"building",
+"Rúa Isabel la Católica"
+],
+[
+-7.86488,
+42.34393,
+"place",
+"Ourense"
+],
+[
+-7.86316,
+42.33641,
+"amenity",
+"Rúa da Unión"
+]
+],
+"Vigo, Pontevedra": [
+[
+-8.72796,
+42.19864,
+"place",
+"Vigo"
+],
+[
+-8.67377,
+42.2101,
+"place",
+"Vigo"
+],
+[
+-8.62617,
+42.23292,
+"aeroway",
+"Camiño do Premidiño"
+],
+[
+-8.71198,
+42.23939,
+"railway",
+"Rúa Areal"
+],
+[
+-8.71202,
+42.23925,
+"railway",
+"Rúa Areal"
+],
+[
+-8.71205,
+42.23945,
+"railway",
+"Rúa Areal"
+],
+[
+-8.71132,
+42.23965,
+"railway",
+"Rúa Areal"
+],
+[
+-8.71208,
+42.23947,
+"railway",
+"Avenida de Beiramar"
+]
+],
+"Salamanca, Salamanca": [
+[
+-5.66402,
+40.96516,
+"place",
+"Salamanca"
+],
+[
+-5.74614,
+40.95923,
+"place",
+"Doñinos de Salamanca"
+],
+[
+-5.64863,
+40.97138,
+"railway",
+"Calle de la Radio"
+],
+[
+-6.02177,
+40.76656,
+"place",
+"Salamanca"
+],
+[
+-5.50164,
+40.95101,
+"aeroway",
+"Carretera de Madrid"
+],
+[
+-5.64876,
+40.97197,
+"shop",
+"Plaza de la Estación"
+],
+[
+-3.6806,
+40.42705,
+"place",
+"Salamanca"
+],
+[
+-5.66375,
+40.96545,
+"amenity",
+"Plaza Mayor"
+]
+],
+"Morón de la Frontera, Sevilla": [
+[
+-5.45596,
+37.12153,
+"place",
+"Morón de la Frontera"
+],
+[
+-5.60428,
+37.16807,
+"aeroway",
+"Carretera de Alcalá de Guadaíra a Morón de la Frontera"
+],
+[
+-5.60428,
+37.16807,
+"military",
+"Carretera de Alcalá de Guadaíra a Morón de la Frontera"
+],
+[
+-5.8149,
+37.32572,
+"highway",
+"Carretera de Alcalá de Guadaíra a Morón de la Frontera"
+],
+[
+-5.69417,
+37.21639,
+"highway",
+"Carretera de Alcalá de Guadaíra a Morón de la Frontera"
+],
+[
+-5.44736,
+37.12533,
+"highway",
+"Carretera de Morón de la Frontera a Sierra de Yeguas"
+],
+[
+-5.40725,
+37.16075,
+"amenity",
+"SE-7204"
+]
+],
+"San Esteban de Gormaz, Soria": [
+[
+-3.20415,
+41.57431,
+"place",
+"San Esteban de Gormaz"
+],
+[
+-3.20106,
+41.5723,
+"landuse",
+"San Esteban de Gormaz"
+],
+[
+-3.20375,
+41.57596,
+"historic",
+"Calle Subida al Castillo"
+],
+[
+-3.20742,
+41.57936,
+"landuse",
+"Cementerio municipal de San Esteban de Gormaz"
+],
+[
+-3.20932,
+41.58046,
+"highway",
+"Carretera de San Esteban de Gormaz"
+],
+[
+-3.20558,
+41.57257,
+"man_made",
+"Carretera de Madrid"
+],
+[
+-3.2814,
+41.58173,
+"place",
+"Soto de San Esteban"
+],
+[
+-3.1471,
+41.54938,
+"place",
+"Pedraja de San Esteban"
+]
+],
+"Constantí, Tarragona": [
+[
+1.21518,
+41.15281,
+"place",
+"Constantí"
+],
+[
+1.18953,
+41.13292,
+"landuse",
+"Consorci d'Aigües de Tarragona"
+],
+[
+1.23148,
+41.14939,
+"highway",
+"Autovia Tarragona - Montblanc"
+],
+[
+1.22805,
+41.14472,
+"highway",
+"Camp de Tarragona a Montblanc"
+],
+[
+1.21929,
+41.15082,
+"highway",
+"Carrer de Tarragona"
+],
+[
+1.21966,
+41.15271,
+"tourism",
+"Avinguda de Vidal i Barraquer"
+]
+],
+"El Vendrell, Tarragona": [
+[
+1.53486,
+41.21997,
+"place",
+"el Vendrell"
+],
+[
+1.53813,
+41.2209,
+"railway",
+"Carrer de Ramon d'Abadal"
+],
+[
+1.53317,
+41.20811,
+"highway",
+"Carretera de Tarragona"
+],
+[
+1.5349,
+41.22002,
+"amenity",
+"Carrer del Mar"
+],
+[
+1.51683,
+41.22956,
+"place",
+"el Nou Vendrell"
+],
+[
+1.55735,
+41.29358,
+"highway",
+"Carretera de Sant Jaume dels Domenys a El Vendrell TP-2442"
+],
+[
+1.55107,
+41.20859,
+"place",
+"Vendrell Mar"
+],
+[
+1.4994,
+41.22119,
+"natural",
+"el Raurell"
+]
+],
+"Santa Bàrbara, Tarragona": [
+[
+0.49276,
+40.71458,
+"place",
+"Santa Bàrbara"
+],
+[
+0.49124,
+40.71556,
+"highway",
+"Carrer de Tarragona"
+],
+[
+1.16075,
+41.37781,
+"leisure",
+"Pla de Santa Bàrbara"
+],
+[
+0.33574,
+40.95511,
+"place",
+"Santa Bàrbara"
+],
+[
+0.33832,
+40.95687,
+"natural",
+"Muntanya de Santa Bàrbara"
+],
+[
+0.3416,
+40.96181,
+"place",
+"Santa Bàrbara"
+],
+[
+1.26145,
+41.56305,
+"place",
+"Torre de Santa Bàrbara"
+],
+[
+0.34234,
+40.9579,
+"place",
+"les Solsides de Santa Bàrbara"
+]
+],
+"Manises, València/Valencia": [
+[
+-0.48132,
+39.48818,
+"aeroway",
+"Carretera del Aeropuerto"
+],
+[
+-0.47181,
+39.49084,
+"aeroway",
+"Autovia d'Accés al Aeroport de València"
+],
+[
+-0.4739,
+39.49152,
+"aeroway",
+"Carrer dels Sants Just i Pastor"
+],
+[
+-0.4752,
+39.49223,
+"aeroway",
+"Carrer dels Sants Just i Pastor"
+],
+[
+-0.46214,
+39.49299,
+"place",
+"Manises"
+],
+[
+-0.37638,
+39.47666,
+"building",
+"Plaça de Manises"
+],
+[
+-0.45053,
+39.48635,
+"highway",
+"Carrer de València"
+],
+[
+-0.45035,
+39.48642,
+"highway",
+"Carrer de València"
+]
+],
+"Valladolid, Valladolid": [
+[
+-4.72599,
+41.62,
+"boundary",
+"Valladolid"
+],
+[
+-4.7286,
+41.65218,
+"place",
+"Valladolid"
+],
+[
+-4.69695,
+41.70305,
+"place",
+"Valladolid"
+],
+[
+-4.72504,
+41.6543,
+"office",
+"Calle de San Juan de Dios"
+],
+[
+-4.84954,
+41.70663,
+"aeroway",
+"Aeropuerto de Valladolid"
+],
+[
+-4.72695,
+41.64213,
+"railway",
+"Calle de Recondo"
+],
+[
+-4.72468,
+41.6565,
+"office",
+"Calle de las Angustias"
+],
+[
+-4.70422,
+41.66016,
+"railway",
+"Paseo de Juan Carlos I"
+]
+],
+"Benavente, Zamora": [
+[
+-5.67386,
+42.00329,
+"place",
+"Benavente"
+],
+[
+-6.16354,
+42.12446,
+"place",
+"Cubo de Benavente"
+],
+[
+-6.63386,
+42.05515,
+"building",
+"Calle Muralla Mariquillo"
+],
+[
+-5.65914,
+42.46857,
+"highway",
+"Gasoducto Zamora-Benavente-León"
+],
+[
+-5.67791,
+42.00178,
+"highway",
+"Calle de Zamora"
+],
+[
+-5.74391,
+41.50583,
+"highway",
+"Calle de Benavente"
+],
+[
+-5.66228,
+42.00435,
+"landuse",
+"Centro de transportes y logística de Benavente"
+],
+[
+-5.86953,
+41.94187,
+"place",
+"Camino de Benavente"
+]
+],
+"Sagunto, València/Valencia": [
+[
+-0.27865,
+39.67929,
+"place",
+"Sagunt / Sagunto"
+],
+[
+-0.27283,
+39.6768,
+"highway",
+"Carrer de València"
+],
+[
+-0.27436,
+39.67426,
+"highway",
+"Carrer de València"
+],
+[
+-0.27805,
+39.67687,
+"amenity",
+"Carrer Vell del Castell"
+],
+[
+-0.27274,
+39.67527,
+"highway",
+"Avinguda del País Valencià"
+]
+],
+"L'Hospitalet de Llobregat, Barcelona": [
+[
+2.09963,
+41.35951,
+"place",
+"l'Hospitalet de Llobregat"
+],
+[
+2.11663,
+41.35518,
+"railway",
+"Travessia Industrial"
+],
+[
+2.1166,
+41.35524,
+"railway",
+"Travessia Industrial"
+],
+[
+2.09008,
+41.36562,
+"highway",
+"Ronda de Dalt"
+],
+[
+2.09107,
+41.3687,
+"highway",
+"Ronda de Dalt"
+]
+],
+"Plaza del Grano, 5, Benavente": [
+[
+-5.67678,
+42.00338,
+"building",
+"Plaza del Grano"
+]
+],
+"San Pedro de Latarce, Valladolid": [
+[
+-5.32639,
+41.73603,
+"place",
+"San Pedro de Latarce"
+],
+[
+-5.32908,
+41.7354,
+"building",
+"Calle del Castillo"
+],
+[
+-5.32462,
+41.73727,
+"shop",
+"Calle del Medio"
+],
+[
+-5.326,
+41.73473,
+"amenity",
+"Plaza Santiago Alta"
+],
+[
+-5.33192,
+41.73401,
+"craft",
+"Calle Arenal"
+],
+[
+-5.33073,
+41.73879,
+"amenity",
+"Cooperativa Latarce"
+],
+[
+-5.31953,
+41.72364,
+"waterway",
+"Arroyo de Castro"
+],
+[
+-5.30501,
+41.74172,
+"place",
+"San Sebastián"
+]
+],
+"Valcabado del Páramo, León": [
+[
+-5.8046,
+42.2236,
+"place",
+"Valcabado del Páramo"
+],
+[
+-5.80275,
+42.1999,
+"historic",
+"Autovía del Noroeste"
+],
+[
+-5.80675,
+42.22217,
+"amenity",
+"Calle Eras"
+],
+[
+-6.41609,
+42.81974,
+"place",
+"Valcabado"
+],
+[
+-5.80389,
+42.25031,
+"highway",
+"Camino Valcabado"
+],
+[
+-5.74852,
+42.34697,
+"highway",
+"Carretera de Villanueva de Carrizo (LE-441) a Valcabado (N-6)"
+],
+[
+-5.73717,
+42.29324,
+"highway",
+"Carretera de Villanueva de Carrizo (LE-441) a Valcabado (N-6)"
+],
+[
+-5.8006,
+42.22311,
+"highway",
+"de Villanueva de Carrizo a Valcabado"
+]
+],
+"Calle del Carmen, 22, Madrid": [
+[
+-3.70482,
+40.41889,
+"place",
+"Calle del Carmen"
+],
+[
+-3.7048,
+40.41886,
+"shop",
+"Calle del Carmen"
+],
+[
+-3.57424,
+40.21263,
+"place",
+"Calle del Carmen"
+],
+[
+-3.70271,
+40.45952,
+"place",
+"Calle de Nuestra Señora del Carmen"
+],
+[
+-3.73957,
+40.40405,
+"building",
+"Calle del Ánsar"
+]
+],
+"El Puerto de Santa María, Cádiz": [
+[
+-6.22527,
+36.6004,
+"place",
+"El Puerto de Santa María"
+],
+[
+-6.217,
+36.6042,
+"railway",
+"Vehículos Autorizados y Taxis"
+],
+[
+-6.21732,
+36.6044,
+"landuse",
+"Intercambiador de El Puerto de Santa María"
+],
+[
+-6.21656,
+36.60445,
+"landuse",
+"Estación de El Puerto de Santa María"
+],
+[
+-6.22581,
+36.60557,
+"landuse",
+"Cementerio Municipal de El Puerto de Santa María"
+],
+[
+-6.21616,
+36.61625,
+"highway",
+"Carretera de Chipiona a El Puerto de Santa María por Rota"
+],
+[
+-6.2984,
+36.63003,
+"highway",
+"Carretera de Chipiona a El Puerto de Santa María por Rota"
+],
+[
+-6.21685,
+36.60552,
+"amenity",
+"Avenida del Monasterio"
+]
+],
+"Santoña, Cantabria": [
+[
+-3.45536,
+43.44494,
+"place",
+"Santoña"
+],
+[
+-3.48424,
+43.42225,
+"leisure",
+"Parque Natural de las Marismas de Santoña, Victoria y Joyel"
+],
+[
+-3.45615,
+43.44485,
+"amenity",
+"Calle de Manzanedo"
+],
+[
+-3.63571,
+43.47109,
+"highway",
+"Avenida de Cantabria"
+]
+],
+"Murcia, Murcia": [
+[
+-1.13054,
+37.99238,
+"place",
+"Murcia"
+],
+[
+-1.1131,
+37.93475,
+"boundary",
+"Murcia"
+],
+[
+-1.12864,
+37.98407,
+"amenity",
+"Plaza del Cardenal Belluga"
+],
+[
+-1.14473,
+38.04222,
+"leisure",
+"Avenida Afición del Real Murcia"
+],
+[
+-1.1852,
+37.99126,
+"amenity",
+"Campus de los Jerónimos"
+],
+[
+-1.47798,
+37.91664,
+"place",
+"Región de Murcia"
+],
+[
+-1.4251,
+37.85151,
+"place",
+"Alhama de Murcia"
+],
+[
+-1.1881,
+37.73933,
+"boundary",
+"Fuente Álamo de Murcia"
+]
+],
+"Alfara del Patriarca, València/Valencia": [
+[
+-0.38566,
+39.54413,
+"place",
+"Alfara del Patriarca"
+],
+[
+-0.38609,
+39.49265,
+"highway",
+"Carrer de Castellonet de la Conquesta"
+],
+[
+-0.38499,
+39.54455,
+"highway",
+"Plaça de l'antic Regne de València"
+],
+[
+-0.38485,
+39.54453,
+"highway",
+"Plaça de l'antic Regne de València"
+],
+[
+-0.387,
+39.54436,
+"highway",
+"Carrer València"
+],
+[
+-0.38468,
+39.49188,
+"highway",
+"Carrer d'Alfara del Patriarca"
+],
+[
+-0.38586,
+39.54186,
+"landuse",
+"Convent de Sant Dídac d'Alfara del Patriarca"
+],
+[
+-0.3707,
+39.53719,
+"highway",
+"Carrer Alfara del Patriarca"
+]
+],
+"Elche, Alacant/Alicante": [
+[
+-0.56575,
+38.28442,
+"aeroway",
+"Camí de Xalefa a l'Altet"
+],
+[
+-0.69884,
+38.26533,
+"place",
+"Elx / Elche"
+],
+[
+-0.52145,
+38.30405,
+"amenity",
+"Avinguda d'Elx"
+],
+[
+-0.69806,
+38.27,
+"tourism",
+"Passeig de l'Estació"
+],
+[
+-0.52982,
+38.30211,
+"highway",
+"travesía Avenida de Elche"
+],
+[
+-0.55278,
+38.28756,
+"highway",
+"Bus - Taxi"
+],
+[
+-0.5635,
+38.28995,
+"landuse",
+"Salas de reuniones Aeropuerto de Alicante"
+],
+[
+-0.76676,
+38.24539,
+"railway",
+"Camí de la Rosaleda"
+]
+],
+"Orihuela, Alacant/Alicante": [
+[
+-0.94488,
+38.08569,
+"place",
+"Orihuela"
+],
+[
+-0.9131,
+38.02756,
+"boundary",
+"Orihuela"
+],
+[
+-0.95755,
+38.20504,
+"waterway",
+"Canal de Alicante"
+],
+[
+-0.9579,
+38.20468,
+"waterway",
+"Canal de Alicante"
+],
+[
+-0.97426,
+38.19839,
+"waterway",
+"Canal de Alicante"
+],
+[
+-0.94599,
+38.08587,
+"amenity",
+"Calle Mayor de Ramón y Cajal"
+],
+[
+-0.94466,
+38.07785,
+"railway",
+"Calle Marqués de Molins"
+],
+[
+-0.94594,
+38.09099,
+"tourism",
+"Subida al Castillo"
+]
+],
+"Nava, Asturias": [
+[
+-5.48188,
+43.34648,
+"boundary",
+"Nava"
+],
+[
+-5.50914,
+43.36117,
+"building",
+"Avenida de la Estación"
+],
+[
+-5.51012,
+43.35719,
+"highway",
+"Calle Asturias"
+],
+[
+-5.50505,
+43.35748,
+"highway",
+"Plaza del Principe de Asturias"
+],
+[
+-5.49741,
+43.33767,
+"boundary",
+"Nava"
+],
+[
+-5.50544,
+43.35828,
+"place",
+"Nava"
+],
+[
+-6.19266,
+43.37094,
+"place",
+"Nava"
+],
+[
+-5.66703,
+43.32633,
+"place",
+"La Nava"
+]
+],
+"Los Corrales de Buelna, Cantabria": [
+[
+-4.06677,
+43.26197,
+"place",
+"Los Corrales de Buelna"
+],
+[
+-4.06397,
+43.25507,
+"railway",
+"Calle Mies del Agua"
+],
+[
+-4.06186,
+43.26839,
+"tourism",
+"Calle San Fernando"
+],
+[
+-4.07363,
+43.30368,
+"waterway",
+"Embalse de Los Corrales de Buelna"
+],
+[
+-3.96911,
+43.28788,
+"highway",
+"Los Corrales de Buelna-Puente Viesgo"
+],
+[
+-4.03002,
+43.26134,
+"natural",
+"Barrio Penías"
+],
+[
+-3.96632,
+43.28875,
+"natural",
+"Los Corrales de Buelna-Puente Viesgo"
+],
+[
+-3.96769,
+43.28892,
+"natural",
+"Los Corrales de Buelna-Puente Viesgo"
+]
+],
+"Dúrcal, Granada": [
+[
+-3.56638,
+36.98793,
+"place",
+"Dúrcal"
+],
+[
+-3.53081,
+37.00397,
+"natural",
+"Peñón de Granada"
+],
+[
+-3.55501,
+37.01634,
+"waterway",
+"Río Dúrcal"
+],
+[
+-3.55565,
+37.01482,
+"waterway",
+"Canal de Dúrcal"
+],
+[
+-3.55737,
+37.01337,
+"waterway",
+"Canal de Dúrcal"
+],
+[
+-3.55506,
+37.01596,
+"waterway",
+"Canal de Dúrcal"
+],
+[
+-3.55512,
+37.01561,
+"waterway",
+"Canal de Dúrcal"
+],
+[
+-3.55474,
+37.01649,
+"waterway",
+"Canal de Dúrcal"
+]
+],
+"Móstoles, Madrid": [
+[
+-3.86492,
+40.32385,
+"place",
+"Móstoles"
+],
+[
+-3.86379,
+40.32858,
+"railway",
+"Paseo de Goya"
+],
+[
+-3.87442,
+40.31631,
+"railway",
+"Calle Río Sella"
+],
+[
+-3.88226,
+40.33095,
+"railway",
+"Calle Granada"
+],
+[
+-3.85951,
+40.31843,
+"leisure",
+"Parque de Madrid"
+],
+[
+-3.66824,
+40.45146,
+"highway",
+"Calle Móstoles"
+],
+[
+-3.66815,
+40.45198,
+"highway",
+"Calle de Móstoles"
+],
+[
+-3.86448,
+40.3337,
+"office",
+"Paseo de Goya"
+]
+],
+"Las Lagunas, Málaga": [
+[
+-4.63969,
+36.54456,
+"landuse",
+"Las Lagunas"
+],
+[
+-5.07173,
+36.6311,
+"place",
+"Las Lagunas"
+],
+[
+-4.30021,
+37.1055,
+"place",
+"Las Lagunas"
+],
+[
+-5.30746,
+36.60063,
+"place",
+"Las Lagunas"
+],
+[
+-4.48417,
+36.7436,
+"highway",
+"Calle Lagunas de Ruidera"
+],
+[
+-4.64261,
+36.53574,
+"place",
+"Jardines de Las Lagunas II"
+],
+[
+-4.64302,
+36.53748,
+"place",
+"Jardines de Las Lagunas"
+],
+[
+-4.63548,
+36.53615,
+"landuse",
+"Parque Las Lagunas"
+]
+],
+"Alaquàs, València/Valencia": [
+[
+-0.46098,
+39.45729,
+"place",
+"Alaquàs"
+],
+[
+-0.44715,
+39.45871,
+"highway",
+"Carretera València - Torrent (per Alaquàs)"
+],
+[
+-0.45615,
+39.4499,
+"highway",
+"Carretera València - Torrent (per Alaquàs)"
+],
+[
+-0.4568,
+39.45786,
+"building",
+"Plaça del Santíssim"
+]
+],
+"Sedaví, València/Valencia": [
+[
+-0.38346,
+39.42471,
+"place",
+"Sedaví"
+],
+[
+-0.38213,
+39.42636,
+"highway",
+"Carrer de València"
+],
+[
+-0.38379,
+39.42295,
+"highway",
+"Carrer de València"
+],
+[
+-0.38321,
+39.42477,
+"highway",
+"Carrer de València"
+],
+[
+-0.38369,
+39.42295,
+"highway",
+"Carrer de València"
+],
+[
+-0.38311,
+39.42475,
+"highway",
+"Carrer de València"
+],
+[
+-0.38351,
+39.42396,
+"highway",
+"Carrer de València"
+],
+[
+-0.38148,
+39.42646,
+"highway",
+"Avinguda del País Valencià"
+]
+],
+"Xinzo de Limia, Ourense": [
+[
+-7.72453,
+42.06378,
+"place",
+"Xinzo de Limia"
+],
+[
+-7.73921,
+42.03573,
+"place",
+"Xinzo de Limia"
+],
+[
+-7.7298,
+42.06536,
+"landuse",
+"Cemiterio de Xinzo de Limia"
+],
+[
+-7.72234,
+42.07998,
+"landuse",
+"Parque Empresarial de Xinzo de Limia"
+],
+[
+-7.95655,
+42.15825,
+"highway",
+"Estrada Xinzo de Limia - Cortegada"
+],
+[
+-8.09334,
+42.2014,
+"highway",
+"Estrada Xinzo de Limia - Cortegada"
+],
+[
+-8.04863,
+42.18909,
+"highway",
+"Estrada Xinzo de Limia - Cortegada"
+],
+[
+-7.77801,
+41.98479,
+"highway",
+"Estrada de Xinzo de Limia a Calvos de Randín"
+]
+],
+"Lorca, Murcia": [
+[
+-1.69886,
+37.6712,
+"place",
+"Lorca"
+],
+[
+-1.77229,
+37.6952,
+"boundary",
+"Lorca"
+],
+[
+-1.55166,
+37.72457,
+"place",
+"Casas de Murcia"
+],
+[
+-1.69632,
+37.67193,
+"railway",
+"Calle periodista Juan López Barnés"
+],
+[
+-1.69745,
+37.67249,
+"boundary",
+"Lorca"
+],
+[
+-1.70527,
+37.67766,
+"leisure",
+"Castillo de Lorca"
+],
+[
+-1.68561,
+37.6807,
+"railway",
+"Calle Canal de San Diego"
+],
+[
+-1.69981,
+37.67641,
+"amenity",
+"Plaza de España"
+]
+],
+"Calle Esteban Mora, 34, Madrid": [
+[
+-3.65259,
+40.43929,
+"building",
+"Calle de Esteban Mora"
+],
+[
+-3.65276,
+40.43936,
+"amenity",
+"Calle de Esteban Mora"
+]
+],
+"Calle Fate, 7, Jerez de la Frontera": [
+[
+-6.13786,
+36.68076,
+"highway",
+"Calle Fate"
+],
+[
+-6.14094,
+36.68191,
+"building",
+"Calle del Aire"
+],
+[
+-6.13987,
+36.68077,
+"tourism",
+"Calle del Aire"
+],
+[
+-3.69133,
+40.24467,
+"highway",
+"Calle de Jerez de la Frontera"
+],
+[
+-1.94394,
+37.39913,
+"highway",
+"Calle de Jerez de la Frontera"
+],
+[
+-6.03688,
+37.3817,
+"highway",
+"Calle Jerez de la Frontera"
+],
+[
+-6.32431,
+36.63123,
+"highway",
+"Calle Jerez de la Frontera (Dos)"
+],
+[
+-6.32352,
+36.6345,
+"highway",
+"Calle Jerez de la Frontera (Dos)"
+]
+],
+"Las Tejeras, Logroño": [
+[
+-2.47179,
+42.45237,
+"place",
+"Las Tejeras"
+],
+[
+-2.47813,
+42.45252,
+"place",
+"Las Tejeras"
+],
+[
+-2.47069,
+42.45353,
+"highway",
+"Calle las Tejeras"
+],
+[
+-2.47457,
+42.45339,
+"highway",
+"Calle las Tejeras"
+],
+[
+-2.47814,
+42.45378,
+"highway",
+"Camino las Tejeras"
+],
+[
+-2.47129,
+42.45269,
+"highway",
+"Calle Prado Viejo"
+],
+[
+-2.47459,
+42.45598,
+"highway",
+"Circunvalación Sur de Logroño"
+]
+],
+"Gran Via de les Corts Catalanes, 373, Barcelona": [
+[
+2.14922,
+41.37633,
+"shop",
+"Gran Via de les Corts Catalanes"
+],
+[
+2.14929,
+41.37627,
+"shop",
+"Gran Via de les Corts Catalanes"
+],
+[
+2.14923,
+41.37632,
+"shop",
+"Gran Via de les Corts Catalanes"
+],
+[
+2.14943,
+41.37601,
+"amenity",
+"Gran Via de les Corts Catalanes"
+],
+[
+2.14924,
+41.37626,
+"shop",
+"Gran Via de les Corts Catalanes"
+],
+[
+2.14933,
+41.37627,
+"shop",
+"Gran Via de les Corts Catalanes"
+],
+[
+2.1492,
+41.37631,
+"shop",
+"Gran Via de les Corts Catalanes"
+],
+[
+2.14985,
+41.37617,
+"place",
+"Gran Via de les Corts Catalanes"
+]
+],
+"Avenida Tramvies, 12, Manises": [],
+"Calle Don Jaime I, 11, Zaragoza": [
+[
+-0.8795,
+41.65254,
+"place",
+"Calle Don Jaime I"
+]
+],
+"Plaza de las Eras, 16, Baza": [
+[
+-2.77604,
+37.48833,
+"place",
+"Plaza de las Eras"
+],
+[
+-2.7762,
+37.4882,
+"highway",
+"Plaza de las Eras"
+],
+[
+-2.7751,
+37.48848,
+"highway",
+"Plaza de las Eras"
+],
+[
+-2.77604,
+37.48833,
+"place",
+"Plaza de las Eras"
+],
+[
+-1.64765,
+40.04147,
+"highway",
+"Plaza de las Eras"
+],
+[
+-6.38209,
+38.45451,
+"leisure",
+"Plaza de las Eras"
+],
+[
+-6.38211,
+38.45437,
+"highway",
+"Plaza de las Eras"
+],
+[
+-2.77574,
+37.4879,
+"tourism",
+"Plaza de las Eras"
+]
+],
+"Calle Juan Fernández, Cartagena": [
+[
+-0.98743,
+37.60672,
+"highway",
+"Calle Juan Fernández"
+],
+[
+-0.9899,
+37.61844,
+"highway",
+"Calle Juan Fernández"
+],
+[
+-0.98919,
+37.61521,
+"highway",
+"Calle Juan Fernández"
+]
+],
+"Calle Cardenal Gil de Albornoz, 4, Cuenca": [
+[
+-2.13647,
+40.07329,
+"highway",
+"Calle Cardenal Gil Albornoz"
+],
+[
+-2.13603,
+40.0734,
+"highway",
+"Calle Cardenal Gil Albornoz"
+],
+[
+-4.84131,
+39.96371,
+"highway",
+"Calle Cardenal Gil de Albornoz"
+],
+[
+-1.32848,
+39.73971,
+"highway",
+"Calle Gil Carrillo de Alborroz"
+],
+[
+-2.23789,
+40.45234,
+"highway",
+"Calle Gil Carrilo de Albornot"
+],
+[
+-1.91057,
+39.5605,
+"place",
+"Calle San Gil Abad"
+],
+[
+-5.69145,
+43.53879,
+"building",
+"Calle Aurora de Albornoz"
+],
+[
+-1.91063,
+39.56053,
+"place",
+"Calle San Gil Abad"
+]
+],
+"Calle Me Falta un Tornillo, 3, Arroyo de la Encomienda": [
+[
+-4.7847,
+41.63018,
+"shop",
+"Calle Me Falta un Tornillo"
+],
+[
+-4.79031,
+41.62946,
+"shop",
+"Calle Me Falta un Tornillo"
+],
+[
+-4.78988,
+41.62883,
+"shop",
+"Calle Me Falta un Tornillo"
+]
+],
+"Rúa do Paseo, 10, Ourense": [
+[
+-7.86467,
+42.34034,
+"highway",
+"Rúa do Paseo"
+],
+[
+-7.86452,
+42.34059,
+"amenity",
+"Rúa do Paseo"
+],
+[
+-7.42244,
+41.98933,
+"highway",
+"Rúa do Paseo"
+],
+[
+-7.87029,
+42.32867,
+"building",
+"Rúa da Fonte do Picho"
+],
+[
+-7.86461,
+42.33416,
+"building",
+"Rúa do Vilar"
+],
+[
+-7.86812,
+42.32951,
+"building",
+"Rúa do Polvorín"
+],
+[
+-7.42267,
+41.98906,
+"historic",
+"Rúa do Paseo"
+],
+[
+-7.42253,
+41.98995,
+"amenity",
+"Rúa do Paseo"
+]
+],
+"C.C. Deiland, Playa Honda": [
+[
+-13.58688,
+28.95678,
+"shop",
+"Calle Chimidas"
+],
+[
+-13.58879,
+28.95715,
+"highway",
+"Deiland"
+],
+[
+-13.58729,
+28.95651,
+"amenity",
+"Calle Chimidas"
+]
+],
+"Calle Estación, 9, Berriz": [
+[
+-3.67443,
+36.83622,
+"building",
+"Calle Estación"
+],
+[
+-4.53992,
+36.82589,
+"place",
+"Calle Estación"
+],
+[
+-3.53792,
+43.07427,
+"place",
+"Calle la Estación"
+],
+[
+-0.75626,
+41.30338,
+"building",
+"Calle de la Estación"
+],
+[
+-1.85211,
+37.13984,
+"building",
+"Calle Estación Nueva"
+],
+[
+-0.83984,
+38.16995,
+"building",
+"Calle Ronda de la Estación"
+],
+[
+-2.94688,
+42.68616,
+"place",
+"Calle de la Estación"
+],
+[
+-5.54037,
+41.04127,
+"place",
+"Calle Segunda de la Estación"
+]
+],
+"Berriz, Bizkaia": [
+[
+-2.57392,
+43.16905,
+"place",
+"Berriz"
+],
+[
+-2.57443,
+43.16846,
+"railway",
+"Arkaraz kalea"
+],
+[
+-2.94571,
+43.28243,
+"natural",
+"Berriz"
+],
+[
+-2.69512,
+43.32613,
+"natural",
+"Berriz"
+],
+[
+-2.57444,
+43.16841,
+"railway",
+"Arkaraz kalea"
+],
+[
+-2.57781,
+43.17394,
+"leisure",
+"Berrizjauregi lorategi botaniko-historikoa"
+],
+[
+-2.57565,
+43.16939,
+"highway",
+"Berrizbeitia kalea"
+],
+[
+-2.94971,
+43.28319,
+"landuse",
+"Berriz Recycling Company SL"
+]
+],
+"Plaza Santa María, 10, Aranda de Duero": [
+[
+-3.68914,
+41.67116,
+"highway",
+"Plaza Santa María"
+],
+[
+-3.68913,
+41.67141,
+"amenity",
+"Plaza Santa María"
+],
+[
+-3.68552,
+41.6699,
+"office",
+"Plaza Jardines de Don Diego"
+],
+[
+-3.68865,
+41.67019,
+"place",
+"Plaza Mayor"
+],
+[
+-3.68795,
+41.67119,
+"shop",
+"Plaza del Trigo"
+],
+[
+-3.67644,
+41.67253,
+"place",
+"Plaza Maestro Nebreda"
+],
+[
+-4.26138,
+41.62957,
+"tourism",
+"Plaza Mayor"
+],
+[
+-3.68365,
+41.68328,
+"highway",
+"Calle Santa María de Lara"
+]
+],
+"Avenida de la Argentina, 36, Gijón": [
+[
+-5.6932,
+43.53969,
+"highway",
+"Avenida de la República Argentina"
+],
+[
+-5.70161,
+43.53865,
+"highway",
+"Avenida de la República Argentina"
+]
+],
+"Avenida de Madrid, 49, Petrer": [
+[
+-0.78442,
+38.47853,
+"highway",
+"Avinguda de Madrid"
+],
+[
+-4.02111,
+39.87281,
+"amenity",
+"Avenida de Madrid"
+],
+[
+-0.78595,
+38.4812,
+"highway",
+"Avinguda de Madrid"
+],
+[
+-3.33457,
+40.54422,
+"building",
+"Avenida de Madrid"
+],
+[
+-0.78441,
+38.47818,
+"highway",
+"Avinguda de Madrid"
+],
+[
+-0.78569,
+38.48096,
+"highway",
+"Avinguda de Madrid"
+],
+[
+-0.78169,
+38.47456,
+"shop",
+"Avinguda de Madrid"
+],
+[
+-0.78578,
+38.48124,
+"amenity",
+"Avinguda de Madrid"
+]
+],
+"Calle Enric Serra, 9, L'Escala": [
+[
+-15.43976,
+28.11323,
+"building",
+"Calle Padre Dámaso Serna"
+]
+],
+"L'Escala, Girona": [
+[
+3.13874,
+42.11353,
+"place",
+"l'Escala"
+],
+[
+3.12959,
+42.11884,
+"highway",
+"Passatge de Girona"
+],
+[
+3.1292,
+42.1175,
+"highway",
+"Avinguda de Girona"
+],
+[
+2.2121,
+42.14902,
+"natural",
+"Turó de l'Escala"
+],
+[
+3.13642,
+42.12194,
+"landuse",
+"Cementiri vell de l'Escala"
+],
+[
+2.20692,
+42.14548,
+"waterway",
+"reclosa de l'Escala"
+],
+[
+2.49076,
+41.77771,
+"natural",
+"Coll de l'Escala"
+],
+[
+2.20416,
+42.1499,
+"place",
+"l'Escala"
+]
+],
+"Plaza de San Juan de Dios, 8, Cádiz": [
+[
+-6.29317,
+36.53004,
+"building",
+"Plaza de San Juan de Dios"
+]
+],
+"Calle Rafael Estela, 21, Llançà": [],
+"Llançà, Girona": [
+[
+3.15118,
+42.36173,
+"place",
+"Llançà"
+],
+[
+3.14916,
+42.3668,
+"railway",
+"Plaça de l'Estació"
+],
+[
+3.15307,
+42.381,
+"highway",
+"Carrer de Girona"
+],
+[
+3.16351,
+42.3734,
+"waterway",
+"Port de Llançà"
+],
+[
+3.14766,
+42.37599,
+"landuse",
+"Depuradora de Llançà"
+],
+[
+2.95981,
+42.26992,
+"highway",
+"Carrer de Llançà"
+],
+[
+2.9732,
+42.27181,
+"highway",
+"Carretera de Llançà"
+],
+[
+3.13203,
+42.1134,
+"highway",
+"Carrer de Llançà"
+]
+],
+"Pamplona, Navarra": [
+[
+-1.65224,
+42.81569,
+"boundary",
+"Pamplona / Iruña"
+],
+[
+-1.65855,
+42.80114,
+"amenity",
+"Sadar kalea"
+],
+[
+-1.6428,
+42.81595,
+"office",
+"Avenida Carlos III el Noble"
+],
+[
+-1.62893,
+42.79548,
+"amenity",
+"Campus de Arrosadía"
+],
+[
+-1.67122,
+42.80552,
+"amenity",
+"Avenida de Barañáin"
+],
+[
+-1.64653,
+42.81955,
+"tourism",
+"Oinutsen kalea"
+],
+[
+-1.64417,
+42.8203,
+"building",
+"Calle del Dos de Mayo"
+],
+[
+-1.63926,
+42.81826,
+"amenity",
+"Andre Maria Erreginaren plaza"
+]
+],
+"Pamplona": [
+[
+-1.65224,
+42.81569,
+"boundary",
+"Pamplona / Iruña"
+],
+[
+-1.64401,
+42.8182,
+"place",
+"Pamplona / Iruña"
+],
+[
+-0.33625,
+42.94841,
+"highway",
+"Pamplona"
+],
+[
+-1.55299,
+42.35706,
+"highway",
+"Pamplona"
+],
+[
+-2.08489,
+42.42518,
+"highway",
+"Pamplona"
+],
+[
+-4.7745,
+36.49327,
+"building",
+"Avenida Zurita"
+],
+[
+2.73677,
+39.52634,
+"tourism",
+"Carrer d'Acaia"
+],
+[
+-5.2504,
+36.31735,
+"building",
+"Calle La Chiripa"
+]
+],
+"Ripollet, Barcelona": [
+[
+2.15731,
+41.49934,
+"place",
+"Ripollet"
+],
+[
+2.1827,
+41.45681,
+"highway",
+"Carrer de Ripollet"
+],
+[
+2.13712,
+41.50498,
+"highway",
+"Autopista Barcelona-Manresa"
+],
+[
+2.1392,
+41.50141,
+"highway",
+"Carretera de Barcelona"
+],
+[
+2.14689,
+41.49913,
+"highway",
+"Autopista Barcelona-Manresa"
+],
+[
+2.14046,
+41.49976,
+"highway",
+"Carretera de Barcelona"
+],
+[
+2.1821,
+41.49674,
+"railway",
+"Carrer d'Aragó"
+],
+[
+2.15342,
+41.49651,
+"amenity",
+"Carrer de Balmes"
+]
+],
+"Reus, Tarragona": [
+[
+1.10761,
+41.15556,
+"place",
+"Reus"
+],
+[
+1.23939,
+41.10606,
+"place",
+"Moll de Reus sud"
+],
+[
+1.24114,
+41.10703,
+"place",
+"Moll de Reus nord"
+],
+[
+1.23058,
+41.11951,
+"highway",
+"Variant de Reus"
+],
+[
+1.22027,
+41.12286,
+"highway",
+"Variant de Reus"
+],
+[
+1.11602,
+41.1413,
+"shop",
+"Avinguda de Salou"
+],
+[
+1.09994,
+41.1606,
+"railway",
+"Plaça de l'Estació"
+],
+[
+1.15775,
+41.14693,
+"aeroway",
+"Carretera de l'Aeroport de Reus"
+]
+],
+"Calle Lamas Carvajal, 24, Ourense": [],
+"C.C. Los Ángeles, Villaverde, Madrid": [
+[
+-3.69964,
+40.35622,
+"place",
+"Los Ángeles"
+],
+[
+-3.69343,
+40.36017,
+"railway",
+"Avenida de Andalucía"
+],
+[
+-3.68375,
+40.3422,
+"railway",
+"Calle de Paterna"
+],
+[
+-3.68811,
+40.34272,
+"place",
+"San Cristóbal"
+],
+[
+-3.69677,
+40.35402,
+"leisure",
+"Parque de la Ciudad de los Ángeles"
+],
+[
+-3.70584,
+40.35877,
+"landuse",
+"Fábrica de vehículos PSA Villaverde"
+],
+[
+-3.6918,
+40.363,
+"landuse",
+"Centro Comercial Los Ángeles"
+],
+[
+-3.70103,
+40.35047,
+"building",
+"Calle de la Virgen de los Desamparados"
+]
+],
+"Avenida Castilla-La Mancha, 4, Cuenca": [
+[
+-3.13002,
+40.01984,
+"highway",
+"Avenida Castilla La Mancha"
+],
+[
+-4.80837,
+40.00467,
+"highway",
+"Avenida de Cuenca"
+],
+[
+-2.87148,
+39.50564,
+"place",
+"Avenida Molinos"
+],
+[
+-1.9117,
+39.56507,
+"place",
+"Avenida del Riato"
+],
+[
+-2.87382,
+39.49808,
+"place",
+"Avenida de Pedro Muñoz"
+],
+[
+-2.86313,
+39.50064,
+"place",
+"Avenida Santa Maria Llanos"
+],
+[
+-1.90666,
+39.56173,
+"place",
+"Avenida de la Justicia"
+]
+],
+"Cuenca, Cuenca": [
+[
+-2.13135,
+40.0661,
+"place",
+"Cuenca"
+],
+[
+-2.22109,
+40.1047,
+"place",
+"Chillarón de Cuenca"
+],
+[
+-2.15356,
+39.94246,
+"place",
+"Cuenca"
+],
+[
+-2.14369,
+40.03396,
+"railway",
+"Calle Alta Velocidad"
+],
+[
+-2.13456,
+40.07158,
+"office",
+"Calle de Aguirre"
+],
+[
+-2.12674,
+40.07924,
+"tourism",
+"Subida a San Pablo"
+],
+[
+-5.05474,
+42.05851,
+"place",
+"Cuenca de Campos"
+],
+[
+-1.9013,
+40.30756,
+"leisure",
+"Parque Natural Serranía de Cuenca"
+]
+],
+"Calle Lepanto, 3, Talavera de la Reina": [
+[
+-4.81842,
+39.96281,
+"highway",
+"Calle Lepanto"
+],
+[
+-4.81775,
+39.96266,
+"shop",
+"Calle de Banderas de Castilla"
+],
+[
+-4.81813,
+39.9634,
+"highway",
+"Avenida Juan Carlos I"
+],
+[
+-4.81829,
+39.96277,
+"craft",
+"Calle Lepanto"
+],
+[
+-4.02781,
+39.86596,
+"highway",
+"Calle de Talavera de la Reina"
+],
+[
+-4.88238,
+40.0097,
+"highway",
+"Calle Talavera de la Reina"
+],
+[
+-4.84873,
+40.17415,
+"highway",
+"Calle Talavera de la Reina"
+],
+[
+-5.20231,
+39.90998,
+"highway",
+"Calle Talavera de la Reina"
+]
+],
+"La Ràpita": [
+[
+0.59001,
+40.61781,
+"place",
+"la Ràpita"
+],
+[
+-0.23798,
+39.91215,
+"natural",
+"la Ràpita"
+],
+[
+1.64772,
+41.31057,
+"place",
+"la Ràpita"
+],
+[
+0.84266,
+41.78287,
+"place",
+"la Ràpita"
+],
+[
+1.18061,
+41.31564,
+"place",
+"la Ràpita"
+],
+[
+-0.2502,
+39.16331,
+"place",
+"la Ràpita"
+],
+[
+0.02867,
+38.68809,
+"natural",
+"Tossal de la Ràpita"
+],
+[
+0.83355,
+41.78745,
+"building",
+"Castell de la Ràpita"
+]
+]
+}
