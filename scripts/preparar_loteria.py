@@ -75,15 +75,15 @@ def situa(loc, dire, i):
 sal, mal = [], []
 for l in (AQUI / 'fuente/loteria.txt').read_text().splitlines():
     if not l or l[0] == '#': continue
-    num, loc, mun, adm, dire, cant, fu, nota = l.split(';')
+    num, loc, mun, adm, dire, cant, fu, nota, tipo = l.split(';')
     ids = {mun} if mun in muni else nombres.get(limpio(mun or loc), set())
     if len(ids) != 1: mal.append((loc, mun, [(i, muni[i][0], provincias[muni[i][1]]) for i in ids])); continue
-    i = next(iter(ids)); sal.append((num, loc, i, adm, dire, cant, fu, nota))
+    i = next(iter(ids)); sal.append((num, loc, i, adm, dire, cant, fu, nota, tipo or ('A' if adm.startswith('Administración') else '')))
 if mal: raise SystemExit('Municipio dudoso:\n' + '\n'.join(map(str, mal)))
 puntos = []
-for num, loc, i, adm, dire, cant, fu, nota in sal:
+for num, loc, i, adm, dire, cant, fu, nota, tipo in sal:
     x, y, exacto = situa(loc, dire, i)
     if dire and not exacto: print('  dirección no localizada, va al centro:', loc, '-', dire)
-    puntos.append({'num': num, 'premio': PREMIO.get(num, 5), 'loc': loc, 'mun': i, 'nmun': muni[i][0], 'prov': provincias[muni[i][1]], 'adm': adm, 'dir': dire, 'cant': cant, 'fu': fu, 'nota': nota, 'x': x, 'y': y, 'exacto': exacto})
+    puntos.append({'num': num, 'premio': PREMIO.get(num, 5), 'loc': loc, 'mun': i, 'nmun': muni[i][0], 'prov': provincias[muni[i][1]], 'adm': adm, 'dir': dire, 'cant': cant, 'fu': fu, 'nota': nota, 'tipo': tipo, 'x': x, 'y': y, 'exacto': exacto})
 (DATOS / 'loteria.json').write_text('[\n' + ',\n'.join(json.dumps(p, ensure_ascii=False, separators=(',', ':')) for p in puntos) + '\n]\n')
 print(len(puntos), 'puntos en', len({p['mun'] for p in puntos}), 'municipios;', sum(p['exacto'] for p in puntos), 'con dirección situada')

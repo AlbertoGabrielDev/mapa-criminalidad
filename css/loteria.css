@@ -10,3 +10,4 @@
 #ficha article{display:grid;grid-template-columns:26px minmax(0,1fr);gap:2px 10px;padding-top:10px;border-top:1px solid var(--line);font-size:14px}#ficha article>div{display:grid;gap:2px}
 #fuentes{font-size:13px}#fuentes summary{cursor:pointer;min-height:32px}#fuentes ul{margin:0 0 8px;padding-left:18px}
 @media(max-width:760px){#panel{max-height:44%}.maplibregl-ctrl-top-right{top:56px}.maplibregl-ctrl-bottom-right{bottom:44%}}
+.vende{color:var(--acc);font-weight:600}#vende{width:100%}

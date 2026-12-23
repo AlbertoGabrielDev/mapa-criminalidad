@@ -4859,5 +4859,1673 @@
 "building",
 "Castell de la Ràpita"
 ]
+],
+"Calle Estudios, 7, Soria": [
+[
+-2.46602,
+41.76526,
+"highway",
+"Calle Estudios"
+],
+[
+-2.46565,
+41.76464,
+"highway",
+"Calle Estudios"
+],
+[
+-2.33808,
+42.10123,
+"highway",
+"Calle Estudios"
+],
+[
+-1.9841,
+41.77786,
+"highway",
+"Calle Estudios"
+],
+[
+-2.46608,
+41.76154,
+"amenity",
+"Calle Bienvenido Calvo"
+],
+[
+-0.55127,
+42.56681,
+"building",
+"Calle de los Estudios"
+],
+[
+-3.70722,
+40.41184,
+"shop",
+"Calle de los Estudios"
+],
+[
+-0.87512,
+41.65174,
+"place",
+"Calle de los Estudios"
+]
+],
+"Calle Jamaica, 2, Salamanca": [
+[
+-5.6436,
+40.97055,
+"shop",
+"Calle Jamaica"
+],
+[
+-5.64376,
+40.97076,
+"shop",
+"Calle Jamaica"
+],
+[
+-5.64369,
+40.97065,
+"place",
+"Calle Jamaica"
+],
+[
+-5.64353,
+40.97047,
+"shop",
+"Calle Jamaica"
+]
+],
+"Calle Mayor, 11, San Esteban de Gormaz": [
+[
+-3.20784,
+41.57554,
+"tourism",
+"Calle Mayor"
+]
+],
+"Calle Santiago, 20, Valladolid": [
+[
+-4.72912,
+41.6497,
+"place",
+"Calle de Santiago"
+],
+[
+-4.74855,
+41.60767,
+"place",
+"Calle Santiago Alba"
+],
+[
+-4.72914,
+41.64969,
+"shop",
+"Calle de Santiago"
+],
+[
+-4.92177,
+41.31298,
+"building",
+"Calle de San Lázaro"
+],
+[
+-4.92348,
+41.30966,
+"building",
+"Calle de las Damas"
+],
+[
+-4.92312,
+41.31216,
+"building",
+"Calle de Inés Fajardo"
+],
+[
+-4.92334,
+41.31267,
+"building",
+"Calle del Humilladero Cruz de la Mata"
+],
+[
+-4.92189,
+41.31135,
+"building",
+"Calle de Álvar Fáñez"
+]
+],
+"Calle Cigüeña, 11, Valladolid": [
+[
+-4.7121,
+41.64507,
+"place",
+"Calle de la Cigüeña"
+]
+],
+"Calle Ferial, 52, Benavente": [
+[
+-4.10216,
+38.68298,
+"building",
+"Calle Benavente"
+],
+[
+-3.32788,
+40.56053,
+"place",
+"Calle de Jacinto Benavente"
+],
+[
+-3.57732,
+40.21008,
+"place",
+"Calle Jacinto Benavente"
+],
+[
+-3.7005,
+40.46584,
+"amenity",
+"Calle del Capitán Blanco Argibay"
+],
+[
+-5.67791,
+42.00461,
+"place",
+"Calle de los Herreros"
+],
+[
+-5.67891,
+42.00496,
+"building",
+"Calle de las Eras"
+],
+[
+-5.67414,
+42.00312,
+"place",
+"Calle Santa Cruz"
+],
+[
+-5.68426,
+42.0033,
+"building",
+"Calle de las Estameñas"
+]
+],
+"Paseo de las Delicias, 107, Madrid": [
+[
+-3.69456,
+40.39363,
+"building",
+"Paseo de las Delicias"
+]
+],
+"Calle Ibiza, 19, Madrid": [
+[
+-3.67655,
+40.41841,
+"place",
+"Calle de Ibiza"
+],
+[
+-3.59421,
+40.06289,
+"place",
+"Calle de Ibiza"
+],
+[
+-3.67497,
+40.41615,
+"building",
+"Calle del Doce de Octubre"
+],
+[
+-3.67713,
+40.42048,
+"place",
+"Calle del Doctor Castelo"
+],
+[
+-3.67698,
+40.41954,
+"place",
+"Calle de Menorca"
+],
+[
+-3.67543,
+40.41705,
+"place",
+"Calle del Alcalde Sáinz de Baranda"
+],
+[
+-3.6787,
+40.42139,
+"building",
+"Calle de Antonio Acuña"
+],
+[
+-3.67735,
+40.42208,
+"amenity",
+"Calle Lope de Rueda"
+]
+],
+"Estación de Chamartín, Madrid": [
+[
+-3.685,
+40.47417,
+"highway",
+"Túnel de Pío XII"
+],
+[
+-3.79107,
+40.64966,
+"highway",
+"Calle de la Estación de Chamartín"
+],
+[
+-3.68895,
+40.46749,
+"building",
+"Paseo de la Castellana"
+],
+[
+-3.67688,
+40.43795,
+"railway",
+"Avenida de América"
+],
+[
+-3.68184,
+40.45147,
+"amenity",
+"Calle de Serrano"
+],
+[
+-3.67596,
+40.4388,
+"amenity",
+"Intercambiador de Av. de América (Largo Recorrido)"
+]
+],
+"Calle Andalucía, 11, Getafe": [
+[
+-3.71761,
+40.31054,
+"building",
+"Calle Andalucía"
+],
+[
+-3.71755,
+40.31048,
+"shop",
+"Calle Andalucía"
+],
+[
+-3.71761,
+40.31048,
+"shop",
+"Calle Andalucía"
+],
+[
+-3.70137,
+40.26939,
+"building",
+"Calle Río Guadalimar"
+]
+],
+"Camino de Humanes, 19, Móstoles": [
+[
+-3.8624,
+40.31922,
+"building",
+"Calle Camino de Humanes"
+]
+],
+"Rambla Sant Esteve, 11, Ripollet": [
+[
+2.15776,
+41.49882,
+"highway",
+"Rambla de Sant Esteve"
+],
+[
+2.15775,
+41.4991,
+"shop",
+"Rambla de Sant Esteve"
+],
+[
+2.15722,
+41.5004,
+"shop",
+"Rambla de Sant Esteve"
+],
+[
+2.15924,
+41.49795,
+"place",
+"Rambla de Sant Jordi"
+],
+[
+2.15917,
+41.49796,
+"place",
+"Rambla de Sant Jordi"
+],
+[
+2.16133,
+41.50085,
+"building",
+"Rambla de Sant Andreu"
+],
+[
+2.16147,
+41.5008,
+"building",
+"Rambla de Sant Andreu"
+]
+],
+"Plaza de la Pastoreta, 6, Reus": [
+[
+1.10506,
+41.14967,
+"place",
+"Plaça de la Pastoreta"
+],
+[
+1.10548,
+41.1499,
+"leisure",
+"Plaça de la Pastoreta"
+],
+[
+1.10532,
+41.14965,
+"highway",
+"Plaça de la Pastoreta"
+],
+[
+1.10585,
+41.14992,
+"highway",
+"Plaça de la Pastoreta"
+],
+[
+1.10557,
+41.14973,
+"tourism",
+"Plaça de la Pastoreta"
+],
+[
+1.10508,
+41.15002,
+"amenity",
+"Plaça de la Pastoreta"
+],
+[
+1.10773,
+41.14709,
+"shop",
+"Carrer de la Costa Brava"
+],
+[
+1.10784,
+41.14718,
+"building",
+"Carrer de la Costa Brava"
+]
+],
+"Calle Fernández de los Ríos, 77, Madrid": [
+[
+-3.71502,
+40.43533,
+"place",
+"Calle de Fernández de los Ríos"
+]
+],
+"Calle José de Cadalso, 74, Madrid": [
+[
+-3.7681,
+40.37336,
+"highway",
+"Calle de José de Cadalso"
+],
+[
+-3.77255,
+40.3814,
+"highway",
+"Calle de José de Cadalso"
+]
+],
+"Calle Mayor, 17, Madrid": [
+[
+-3.7064,
+40.41627,
+"place",
+"Calle Mayor"
+],
+[
+-4.12312,
+40.55565,
+"building",
+"Calle Mayor"
+],
+[
+-3.50541,
+40.56879,
+"place",
+"Calle Mayor"
+],
+[
+-3.53637,
+40.82651,
+"building",
+"Calle Mayor"
+],
+[
+-3.76706,
+40.81319,
+"place",
+"Calle Mayor"
+],
+[
+-4.02832,
+40.34907,
+"place",
+"Calle Mayor"
+],
+[
+-3.60458,
+40.81662,
+"building",
+"Calle Mayor"
+],
+[
+-3.3658,
+40.48251,
+"building",
+"Calle Mayor"
+]
+],
+"C.C. Madrid Sur, Madrid": [
+[
+-3.7213,
+40.30943,
+"office",
+"Avenida de los Ángeles"
+],
+[
+-3.81202,
+40.34521,
+"railway",
+"Avenida de Leganés"
+],
+[
+-3.69766,
+40.39154,
+"amenity",
+"Bypass Sur"
+],
+[
+-3.66593,
+40.51683,
+"highway",
+"Ronda de la Comunicación"
+],
+[
+-3.57838,
+40.45089,
+"office",
+"Avenida Sur del Aeropuerto de Barajas"
+],
+[
+-3.84822,
+40.34077,
+"shop",
+"C. Oslo"
+],
+[
+-3.32125,
+40.48882,
+"boundary",
+"Arciprestazgo de Alcalá Sur"
+],
+[
+-3.71011,
+40.34164,
+"landuse",
+"Base de mantenimiento Madrid-Sur"
+]
+],
+"Estación de Atocha, Madrid": [
+[
+-3.68956,
+40.40669,
+"highway",
+"Intercambiador de Atocha"
+],
+[
+-3.69028,
+40.40746,
+"highway",
+"Avenida de la Ciudad de Barcelona"
+],
+[
+-3.68911,
+40.40663,
+"highway",
+"Avenida de la Ciudad de Barcelona"
+],
+[
+-3.69147,
+40.40884,
+"railway",
+"Paseo de la Infanta Isabel"
+],
+[
+-3.68963,
+40.40431,
+"landuse",
+"Estación Pasante Atocha"
+],
+[
+-3.68756,
+40.40499,
+"amenity",
+"Avenida de la Ciudad de Barcelona"
+],
+[
+-3.6888,
+40.40768,
+"highway",
+"Calle de Alfonso XII"
+],
+[
+-3.68851,
+40.4077,
+"highway",
+"Calle de Alfonso XII"
+]
+],
+"Estación Puente Alcocer, Madrid": [
+[
+-3.70502,
+40.35034,
+"railway",
+"Calle de Alcocer"
+],
+[
+-3.70534,
+40.35021,
+"highway",
+"Calle de Alcocer"
+],
+[
+-3.70608,
+40.35021,
+"highway",
+"Carretera de Carabanchel a Villaverde"
+],
+[
+-3.70512,
+40.35053,
+"railway",
+"Calle de Alcocer"
+],
+[
+-3.7042,
+40.35067,
+"amenity",
+"Calle de Anoeta"
+],
+[
+-3.70266,
+40.34937,
+"building",
+"Calle de Alcocer"
+],
+[
+-3.70494,
+40.35018,
+"railway",
+"Calle de Alcocer"
+],
+[
+-3.67772,
+40.38893,
+"railway",
+"Calle de Méndez Álvaro"
+]
+],
+"Calle Río Manzanares, 25, Leganés": [
+[
+-3.76937,
+40.3336,
+"highway",
+"Calle Río Manzanares"
+],
+[
+-3.76897,
+40.33375,
+"highway",
+"Calle Río Manzanares"
+],
+[
+-3.76944,
+40.33546,
+"highway",
+"Calle Río Manzanares"
+],
+[
+-3.77026,
+40.33528,
+"highway",
+"Calle Río Duero"
+],
+[
+-3.76945,
+40.33479,
+"amenity",
+"Calle Río Manzanares"
+],
+[
+-3.76772,
+40.33497,
+"place",
+"Calle Río Duero"
+]
+],
+"Granollers, Barcelona": [
+[
+2.2876,
+41.60796,
+"place",
+"Granollers"
+],
+[
+2.28709,
+41.60804,
+"amenity",
+"Plaça de la Porxada"
+],
+[
+2.29161,
+41.59965,
+"railway",
+"Carrer Llevant"
+],
+[
+2.29123,
+41.5997,
+"building",
+"Carrer Llevant"
+],
+[
+2.27658,
+41.61124,
+"railway",
+"Carrer Joan Maragall"
+],
+[
+2.29444,
+41.61723,
+"railway",
+"Carrer del Pont de Bellavista"
+],
+[
+2.29448,
+41.61731,
+"railway",
+"Carrer d'Aragó"
+],
+[
+2.29443,
+41.61732,
+"railway",
+"Carrer d'Aragó"
+]
+],
+"Mazarrón, Murcia": [
+[
+-1.31515,
+37.59844,
+"place",
+"Mazarrón"
+],
+[
+-1.2663,
+37.56601,
+"place",
+"Puerto de Mazarrón"
+],
+[
+-1.19322,
+37.93575,
+"highway",
+"Avenida de Mazarrón"
+],
+[
+-1.17435,
+37.94006,
+"highway",
+"Avenida de Mazarrón"
+],
+[
+-1.35593,
+37.83718,
+"highway",
+"Camino Viejo de Mazarrón"
+],
+[
+-1.31724,
+37.59715,
+"historic",
+"Calle Antonete Gálvez"
+]
+],
+"O Grove, Pontevedra": [
+[
+-8.89618,
+42.47014,
+"place",
+"O Grove"
+],
+[
+-8.89497,
+42.46939,
+"place",
+"O Grove"
+],
+[
+-8.86509,
+42.49636,
+"place",
+"O Grove"
+],
+[
+-8.89497,
+42.46939,
+"place",
+"O Grove"
+],
+[
+-8.84194,
+42.46972,
+"leisure",
+"ZEPA Complexo Intermareal Umia-O Grove, A Lanzada, Punta Carreirón e Lagoa Bodeira"
+],
+[
+-8.84161,
+42.46815,
+"leisure",
+"Complexo Intermareal Umia-O Grove, A Lanzada, Punta Carreirón e Lagoa Bodeira"
+],
+[
+-8.90094,
+42.53662,
+"leisure",
+"ZEC Complexo Ons-O Grove"
+],
+[
+-8.84119,
+42.49817,
+"place",
+"O Con dos Corvos"
+]
+],
+"A Pobra do Caramiñal, A Coruña": [
+[
+-8.93704,
+42.62912,
+"place",
+"A Pobra do Caramiñal"
+],
+[
+-8.93804,
+42.60346,
+"place",
+"A Pobra do Caramiñal"
+],
+[
+-8.93551,
+42.60882,
+"amenity",
+"Rúa de Anxo Rei Ballesteros"
+],
+[
+-8.93454,
+42.59779,
+"natural",
+"A Xunqueira do Caramiñal"
+],
+[
+-8.93906,
+42.60335,
+"amenity",
+"Rúa Gasset"
+],
+[
+-8.9358,
+42.60932,
+"amenity",
+"Rúa de Anxo Rei Ballesteros"
+],
+[
+-8.93763,
+42.59944,
+"shop",
+"Rúa Venecia"
+],
+[
+-8.9373,
+42.60355,
+"amenity",
+"Rúa de Castelao"
+]
+],
+"Lourenzá, Lugo": [
+[
+-7.28505,
+43.45957,
+"place",
+"Lourenzá"
+],
+[
+-7.28875,
+43.43596,
+"place",
+"Lourenzá"
+],
+[
+-7.29428,
+43.48822,
+"place",
+"Lourenzá"
+],
+[
+-7.28875,
+43.4395,
+"place",
+"San Tomé de Lourenzá"
+],
+[
+-7.29789,
+43.47101,
+"amenity",
+"Praza do Conde Santo"
+],
+[
+-7.29554,
+43.44751,
+"place",
+"San Xurxo de Lourenzá"
+],
+[
+-7.26286,
+43.41992,
+"place",
+"Santo Adrao de Lourenzá"
+],
+[
+-7.27269,
+43.42744,
+"landuse",
+"Cemiterio de Santo Adrao de Lourenzá"
+]
+],
+"O Carballiño, Ourense": [
+[
+-8.06515,
+42.44673,
+"place",
+"O Carballiño"
+],
+[
+-8.10056,
+42.45657,
+"place",
+"O Carballiño"
+],
+[
+-8.06881,
+42.43142,
+"building",
+"Rúa 25 de Xullo"
+],
+[
+-8.06866,
+42.43152,
+"railway",
+"Rúa 25 de Xullo"
+],
+[
+-8.0921,
+42.42127,
+"amenity",
+"Estrada Partovia - O Carballiño"
+],
+[
+-8.07737,
+42.43123,
+"place",
+"O Carballiño"
+],
+[
+-8.07802,
+42.43,
+"place",
+"O Carballiño"
+],
+[
+-7.75597,
+42.14764,
+"place",
+"O Carballiño"
+]
+],
+"L'Olleria, València/Valencia": [
+[
+-0.55357,
+38.91446,
+"place",
+"l'Olleria"
+],
+[
+-0.22133,
+38.93731,
+"highway",
+"Carretera l'Olleria - Gandia - Oliva"
+],
+[
+-0.238,
+38.93904,
+"highway",
+"Carretera l'Olleria - Gandia - Oliva"
+],
+[
+-0.55186,
+38.91276,
+"highway",
+"Carrer València"
+],
+[
+-0.57242,
+38.93016,
+"mountain_pass",
+"Port de l'Olleria"
+],
+[
+-0.53725,
+38.90328,
+"leisure",
+"Cementerio l'Olleria"
+],
+[
+-0.52822,
+38.90835,
+"landuse",
+"Polígono Industrial L'Olleria"
+],
+[
+-0.50406,
+38.89582,
+"place",
+"L'Olleria"
+]
+],
+"San Sebastián, Gipuzkoa": [
+[
+-1.98389,
+43.32242,
+"place",
+"Donostia / San Sebastián"
+],
+[
+-1.97693,
+43.31774,
+"railway",
+"Frantzia pasealekua"
+],
+[
+-1.98174,
+43.31308,
+"building",
+"Easo plaza"
+],
+[
+-1.98574,
+43.32151,
+"amenity",
+"Kanpandegi"
+],
+[
+-1.98411,
+43.32455,
+"amenity",
+"San Juan kalea"
+],
+[
+-1.91318,
+43.29745,
+"building",
+"La Herradura"
+],
+[
+-1.79188,
+43.35665,
+"aeroway",
+"Gabarrari kalea"
+],
+[
+-1.97502,
+43.32356,
+"amenity",
+"San Frantzisko kalea"
+]
+],
+"Miguel Esteban, Toledo": [
+[
+-3.07619,
+39.52605,
+"place",
+"Miguel Esteban"
+],
+[
+-3.0517,
+39.51716,
+"water",
+"Charcones de Miguel Esteban"
+],
+[
+-3.05155,
+39.51973,
+"water",
+"Charcones de Miguel Esteban"
+],
+[
+-3.31481,
+39.47944,
+"highway",
+"Carretera de Miguel Esteban a Villafranca de los Caballeros"
+],
+[
+-3.12608,
+39.54564,
+"highway",
+"Camino de Villacañas a Miguel Esteban"
+],
+[
+-3.25299,
+39.50661,
+"highway",
+"Carretera de Miguel Esteban a Villafranca de los Caballeros"
+],
+[
+-3.02934,
+39.48076,
+"highway",
+"Camino de Miguel Esteban a Pedro Muñoz"
+],
+[
+-3.11711,
+39.59378,
+"highway",
+"Calle Miguel Esteban"
+]
+],
+"Antequera, Málaga": [
+[
+-4.55966,
+37.01837,
+"place",
+"Antequera"
+],
+[
+-4.62248,
+37.04919,
+"place",
+"Antequera"
+],
+[
+-4.56093,
+37.02819,
+"building",
+"Barriada de la Estación"
+],
+[
+-4.45387,
+36.72179,
+"place",
+"Camino de Antequera"
+],
+[
+-4.54699,
+37.02434,
+"leisure",
+"Conjunto arqueológico Dólmenes de Antequera"
+],
+[
+-4.54541,
+36.96364,
+"leisure",
+"Paraje Natural Torcal de Antequera"
+],
+[
+-4.55849,
+36.96108,
+"leisure",
+"El Torcal de Antequera"
+],
+[
+-4.71952,
+37.07016,
+"railway",
+"Antequera-Santa Ana"
+]
+],
+"Málaga, Málaga": [
+[
+-4.4422,
+36.76479,
+"place",
+"Málaga"
+],
+[
+-4.49996,
+36.67854,
+"aeroway",
+"Avenida del Comandante García Morato"
+],
+[
+-4.49022,
+36.67495,
+"aeroway",
+"Avenida del Comandante García Morato"
+],
+[
+-4.54738,
+36.79601,
+"place",
+"Málaga"
+],
+[
+-4.49537,
+36.71651,
+"amenity",
+"Avenida Cervantes"
+],
+[
+-4.41828,
+36.72155,
+"tourism",
+"Calle San Agustín"
+],
+[
+-4.43236,
+36.71162,
+"railway",
+"Calle Explanada de la Estación"
+],
+[
+-4.41941,
+36.72018,
+"amenity",
+"Calle Molina Lario"
+]
+],
+"Jerez de la Frontera, Cádiz": [
+[
+-6.13774,
+36.68169,
+"place",
+"Jerez de la Frontera"
+],
+[
+-6.1261,
+36.67981,
+"railway",
+"Avenida de Medina Sidonia"
+],
+[
+-6.13987,
+36.68077,
+"tourism",
+"Calle del Aire"
+],
+[
+-6.03251,
+36.7078,
+"leisure",
+"Acceso a Circuito permanente de Jerez"
+],
+[
+-6.14094,
+36.68191,
+"building",
+"Calle del Aire"
+],
+[
+-6.01086,
+36.84179,
+"highway",
+"Vía Augusta desde Cádiz /Jérez de la Frontera a El Cuero - Cañada Real de Cádiz a Sevilla"
+],
+[
+-6.02907,
+36.82629,
+"highway",
+"Vía Augusta desde Cádiz /Jérez de la Frontera a El Cuero"
+],
+[
+-6.06405,
+36.74378,
+"aeroway",
+"Acceso al Aeropuerto de Jerez de la Frontera"
+]
+],
+"Córdoba, Córdoba": [
+[
+-4.77601,
+37.88458,
+"place",
+"Córdoba"
+],
+[
+-4.72531,
+37.90432,
+"shop",
+"Polígono Industrial Las Quemadas"
+],
+[
+-4.19804,
+37.43843,
+"place",
+"Priego de Córdoba"
+],
+[
+-4.62797,
+38.32302,
+"place",
+"Villanueva de Córdoba"
+],
+[
+-4.55336,
+37.95048,
+"boundary",
+"Villafranca de Córdoba"
+],
+[
+-4.74305,
+37.54769,
+"boundary",
+"Montalbán de Córdoba"
+],
+[
+-5.01463,
+38.07563,
+"place",
+"Villaviciosa de Córdoba"
+],
+[
+-4.77945,
+37.87903,
+"amenity",
+"Calle del Cardenal Herrero"
+]
+],
+"Llanes, Asturias": [
+[
+-4.75308,
+43.42112,
+"place",
+"Llanes"
+],
+[
+-4.75912,
+43.42091,
+"railway",
+"Román Romano"
+],
+[
+-4.75656,
+43.3964,
+"boundary",
+"Llanes"
+],
+[
+-4.80136,
+43.41323,
+"tourism",
+"Muséu Etnográficu del Oriente d'Asturias"
+],
+[
+-4.75395,
+43.42139,
+"amenity",
+"Calle Posada Herrera"
+],
+[
+-4.9395,
+43.43759,
+"place",
+"Nueva"
+],
+[
+-4.75508,
+43.42128,
+"building",
+"Calle Posada Herrera"
+],
+[
+-4.86305,
+43.42413,
+"place",
+"Posada de Llanes"
+]
+],
+"Cabezón de la Sal, Cantabria": [
+[
+-4.23585,
+43.30807,
+"place",
+"Cabezón de la Sal"
+],
+[
+-4.23176,
+43.30784,
+"railway",
+"Avenida Textil Santanderina"
+],
+[
+-4.24636,
+43.30951,
+"landuse",
+"Cementerio de Cabezón de la Sal"
+],
+[
+-4.26516,
+43.35235,
+"highway",
+"Cabezón de la Sal-Comillas"
+],
+[
+-4.24483,
+43.31135,
+"highway",
+"Cabezón de la Sal-Comillas"
+],
+[
+-4.236,
+43.28705,
+"highway",
+"Cabezón de la Sal-Valle de Cabuérniga"
+],
+[
+-4.2847,
+43.2435,
+"highway",
+"Cabezón de la Sal-Valle de Cabuérniga"
+],
+[
+-4.19355,
+43.32301,
+"railway",
+"Virgen de la Peña"
+]
+],
+"La Guancha, Santa Cruz de Tenerife": [
+[
+-16.64486,
+28.35086,
+"boundary",
+"La Guancha"
+],
+[
+-16.65158,
+28.37383,
+"place",
+"La Guancha"
+],
+[
+-16.28034,
+28.46794,
+"highway",
+"Calle La Guancha"
+],
+[
+-16.68622,
+28.36519,
+"waterway",
+"Canal La Guancha-Icod"
+],
+[
+-16.7214,
+28.36018,
+"waterway",
+"Canal La Guancha-Icod"
+],
+[
+-16.70042,
+28.36173,
+"waterway",
+"Canal La Guancha-Icod"
+],
+[
+-16.70203,
+28.36191,
+"waterway",
+"Canal La Guancha-Icod"
+],
+[
+-16.65606,
+28.36482,
+"landuse",
+"EDAS Cruz de Tarifes"
+]
+],
+"La Ràpita, Tarragona": [
+[
+0.59001,
+40.61781,
+"place",
+"la Ràpita"
+],
+[
+1.18061,
+41.31564,
+"place",
+"la Ràpita"
+],
+[
+0.58952,
+40.69326,
+"waterway",
+"Canal de la Ràpita"
+],
+[
+0.58457,
+40.6278,
+"landuse",
+"Cementiri de la Ràpita"
+],
+[
+0.58586,
+40.62358,
+"tourism",
+"Carrer del Doctor Torné"
+],
+[
+0.54419,
+40.6323,
+"natural",
+"la Foradada"
+],
+[
+0.66145,
+40.56045,
+"man_made",
+"Camí de les Salines"
+],
+[
+0.68465,
+40.581,
+"landuse",
+"les Salines de la Trinitat"
+]
+],
+"Rúa Mayor, 36, Salamanca": [
+[
+-5.66603,
+40.96229,
+"building",
+"Calle Rúa Mayor"
+],
+[
+-5.6659,
+40.96232,
+"shop",
+"Calle Rúa Mayor"
+],
+[
+-5.66598,
+40.96221,
+"shop",
+"Calle Rúa Mayor"
+]
+],
+"Paseo del Rollo, 15, Salamanca": [
+[
+-5.65296,
+40.96543,
+"place",
+"Paseo del Rollo"
+]
+],
+"Avenida Federico Cantero Villamil, 17, Zamora": [
+[
+-5.7394,
+41.51451,
+"highway",
+"Avenida de Federico Cantero Villamil"
+],
+[
+-5.74004,
+41.51326,
+"highway",
+"Avenida de Federico Cantero Villamil"
+],
+[
+-5.73998,
+41.51358,
+"highway",
+"Avenida de Federico Cantero Villamil"
+],
+[
+-5.73972,
+41.51372,
+"highway",
+"Avenida de Federico Cantero Villamil"
+]
+],
+"Calle La Presa, 2, Cantimpalos": [
+[
+-4.47863,
+42.45382,
+"place",
+"Calle la Presa"
+],
+[
+-6.50775,
+42.69892,
+"place",
+"Calle La Presa"
+],
+[
+-5.48744,
+42.5024,
+"highway",
+"Calle la Presa"
+],
+[
+-5.51201,
+42.45759,
+"highway",
+"Calle la Presa"
+],
+[
+-6.5858,
+42.25265,
+"highway",
+"Calle la Presa"
+],
+[
+-6.58568,
+42.25343,
+"highway",
+"Calle la Presa"
+],
+[
+-5.89432,
+42.50311,
+"highway",
+"Calle La Presa"
+],
+[
+-5.88032,
+42.51659,
+"highway",
+"Calle La Presa"
+]
+],
+"Cantimpalos, Segovia": [
+[
+-4.15796,
+41.07498,
+"place",
+"Cantimpalos"
+],
+[
+-4.15656,
+41.07115,
+"highway",
+"Calle Segovia"
+],
+[
+-4.14862,
+41.05721,
+"highway",
+"Camino de Segovia"
+],
+[
+-4.13301,
+41.07775,
+"landuse",
+"Jambur Cantimpalos"
+],
+[
+-4.14647,
+41.07641,
+"landuse",
+"Polígono Industrial de Cantimpalos"
+],
+[
+-4.12584,
+41.03972,
+"highway",
+"Camino de Cantimpalos"
+],
+[
+-4.11081,
+41.06686,
+"highway",
+"Camino de Cantimpalos"
+],
+[
+-4.11135,
+41.0283,
+"highway",
+"Camino de Cantimpalos"
+]
 ]
 }
